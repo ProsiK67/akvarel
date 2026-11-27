@@ -1,0 +1,2931 @@
+{
+  "company": {
+    "name": "Акварель",
+    "phone": "+7 (473) 258-43-25",
+    "phoneRaw": "+74732584325",
+    "email": "romalat@ya.ru",
+    "address": "г. Воронеж, ул. Пирогова, 87 б, оф. 203",
+    "hours": "Пн–Пт 10:00–18:00, без перерыва"
+  },
+  "products": [
+    {
+      "link": "/katalog/kuhni/pryamaya_kuhnya_fasady_akrilajn_chrnyj_i_vanil/",
+      "slug": "pryamaya_kuhnya_fasady_akrilajn_chrnyj_i_vanil",
+      "title": "Прямая кухня фасады акрилайн чёрный и ваниль",
+      "category": "kuhni",
+      "short": "Кухня на заказ. Высота навесных шкафов 720, длина кухни 4 м.п.\n Фасады Акрилайн черный и ваниль\n Цена от 30 000 руб",
+      "price": "Цена от 30 000 руб",
+      "description": "Линейная кухня в стиле хайтек. Строгие геометрические линии, максимальная функциональность и глубокий глянец. Безукоризненная отделка и правильный подбор фурнитуры делают этот гарнитур настоящей находкой для хозяйки. Проект этой кухни на заказ подготовила дизайнер Галина",
+      "images": [
+        "assets/img/catalog/kuhni/pryamaya_kuhnya_fasady_akrilajn_chrnyj_i_vanil-1.jpg",
+        "assets/img/catalog/kuhni/pryamaya_kuhnya_fasady_akrilajn_chrnyj_i_vanil-2.jpg",
+        "assets/img/catalog/kuhni/pryamaya_kuhnya_fasady_akrilajn_chrnyj_i_vanil-3.jpg",
+        "assets/img/catalog/kuhni/pryamaya_kuhnya_fasady_akrilajn_chrnyj_i_vanil-4.jpg",
+        "assets/img/catalog/kuhni/pryamaya_kuhnya_fasady_akrilajn_chrnyj_i_vanil-5.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/pryamaya_kuhnya_fasady_akrilajn_chrnyj_i_vanil-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/pryamaya_kuhnya_fasady_plastik_kapuchino/",
+      "slug": "pryamaya_kuhnya_fasady_plastik_kapuchino",
+      "title": "Прямая кухня фасады пластик капучино",
+      "category": "kuhni",
+      "short": "Кухня на заказ. Длина кухни 3,8 м.п., \n Высота навесных шкафчиков 72см\n Материал - Итальянский пластик \n Цена кухни - от 83400 руб",
+      "price": "Цена кухни - от 83400 руб",
+      "description": "Линейное расположение кухни удобно для совместной готовки несколькими членами семьи, сушилка для посуды в верхнем ярусе и место под посудомоечную машину решают для хозяйки задачу мытья и хранения посуды. Фасады из глянцевого пластика с перламутровым эффектом очень практичны в уходе. Хотите купить кухню? Вызовите замерщика бесплатно",
+      "images": [
+        "assets/img/catalog/kuhni/pryamaya_kuhnya_fasady_plastik_kapuchino-1.jpg",
+        "assets/img/catalog/kuhni/pryamaya_kuhnya_fasady_plastik_kapuchino-2.jpg",
+        "assets/img/catalog/kuhni/pryamaya_kuhnya_fasady_plastik_kapuchino-3.jpg",
+        "assets/img/catalog/kuhni/pryamaya_kuhnya_fasady_plastik_kapuchino-4.jpg",
+        "assets/img/catalog/kuhni/pryamaya_kuhnya_fasady_plastik_kapuchino-5.jpg",
+        "assets/img/catalog/kuhni/pryamaya_kuhnya_fasady_plastik_kapuchino-6.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/pryamaya_kuhnya_fasady_plastik_kapuchino-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/pryamaya_kuhnya_s_patinirovannymi_fasadami_belyj_yasen/",
+      "slug": "pryamaya_kuhnya_s_patinirovannymi_fasadami_belyj_yasen",
+      "title": "Прямая кухня с патинированными фасадами белый ясень",
+      "category": "kuhni",
+      "short": "Кухня на заказ с итальянскими фасадами\n Длина 3м. 15см\n Фасады - Соната Сильвер\n Цена от 33 000 руб",
+      "price": "Цена от 33 000 руб",
+      "description": "Кухонный гарнитур для кухни 9 квадратных метров. Расположение вдоль стены, встроенный в пенал холодильник, позволяют оставить место для большой обеденной группы, столешница из аркилового камня Samsung Tempest и мойка из кварца практичны и легки в уходе. За нижним карнизом расположена подсветка, верхний кухонный карниз плотно закрывает щель между потолком и кухонными модулями. Дверцы и ящики оснащены фурнитурой Blum, что делает пользование кухни приятным и удобным",
+      "images": [
+        "assets/img/catalog/kuhni/pryamaya_kuhnya_s_patinirovannymi_fasadami_belyj_yasen-1.jpg",
+        "assets/img/catalog/kuhni/pryamaya_kuhnya_s_patinirovannymi_fasadami_belyj_yasen-2.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/pryamaya_kuhnya_s_patinirovannymi_fasadami_belyj_yasen-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/kuhnya-2400-4200/",
+      "slug": "kuhnya-2400-4200",
+      "title": "Большая угловая кухня 2400х4200",
+      "category": "kuhni",
+      "short": "4м 20см х 2м 40см\n Массив Италия\n Хотите купить кухню с такими фасадами? Приходите к нам\n Цена от 35 000 руб",
+      "price": "Цена от 35 000 руб",
+      "description": "Элегантная утонченность кухонного гарнитура говорит сама за себя: утонченные линии, качественная отделка и грамотная работа с деталями. Презентабельный вид кухни сочетается с максимальной функциональностью: гарнитур имеет множество удобных шкафчиков и полок. Отделка деревом глубокого оттенка позволяет создавать ощущение дополнительного уюта. Фасады — массив итальянского производства. Размер: 2400×4200. Высота навесных шкафов: 960.",
+      "images": [
+        "assets/img/catalog/kuhni/kuhnya-2400-4200-1.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/kuhnya-2400-4200-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/uglovaya_kuhnya_s_barnoj_stojkoj/",
+      "slug": "uglovaya_kuhnya_s_barnoj_stojkoj",
+      "title": "Угловая кухня с барной стойкой",
+      "category": "kuhni",
+      "short": "Длина 3м 60см, угол 2м 10см, \n барная стойка 1м 40см\n Материал - пластик Арпа\n Цена от 38 000 руб",
+      "price": "Цена от 38 000 руб",
+      "description": "Кухонный гарнитур изготовлен для квартиры - студии по проекту известного Воронежского дизайнера. Сдержанные тона, строгий стиль, грамотно продуманное расположение кухонной техники делают эту кухню эстетичной и удобной. Нестандартное решение - встроенная стиральная машина замаскирована барной стойкой. Верхние фасады - пластик Arpa 2516, белый перламутр, нижние фасады - матовый итальянский пластик с тиснением Aleve. Выкатные ящики оснащены направляющими Блюм, распашные дверцы - петли блюм",
+      "images": [
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_s_barnoj_stojkoj-1.jpg",
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_s_barnoj_stojkoj-2.jpg",
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_s_barnoj_stojkoj-3.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/uglovaya_kuhnya_s_barnoj_stojkoj-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/uglovaya_kuhnya_s_glyancevymi_fasadami/",
+      "slug": "uglovaya_kuhnya_s_glyancevymi_fasadami",
+      "title": "Угловая кухня с глянцевыми фасадами",
+      "category": "kuhni",
+      "short": "Размер 2м 50см х 2м 90см\n Фасады Adellkreis Brilliantin\n Цена от 132 000 руб",
+      "price": "Цена от 132 000 руб",
+      "description": "Красивая и функциональная кухня для однокомнатной квартиры. Нестандартные размеры. Встроенная в кухню стиральая машина. Кухня расположена по трем стенам. Встроенная техника - духовой шкаф, стиральная машина, микроволновка. Изготовлена в соответствии с техническим заданием заказчика. Пластиковая панель между столешницей и верхними шкафчиками в цвет кухонной столешницы.",
+      "images": [
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_s_glyancevymi_fasadami-1.jpg",
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_s_glyancevymi_fasadami-2.jpg",
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_s_glyancevymi_fasadami-3.jpg",
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_s_glyancevymi_fasadami-4.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/uglovaya_kuhnya_s_glyancevymi_fasadami-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/uglovaya_kuhnya_fasady_chrnyj_plyus_bezhevyj/",
+      "slug": "uglovaya_kuhnya_fasady_chrnyj_plyus_bezhevyj",
+      "title": "Угловая кухня фасады чёрный плюс бежевый",
+      "category": "kuhni",
+      "short": "Размер 2м х 3м 30 см\n Фасады пластик матовый Cliff\n Столешница и стеновая панель Союз\n Цена от 82000",
+      "price": "Цена от 82000",
+      "description": "Угловая кухня изготовлена для квартиры с помещением кухни 11м2. Фасаы для кухни изготовлены из итальянского пластика Cliff, кромки на фасадах повторяют тиснение пластика. Влагостойкая столешница Перлино и стеновая панель в тон изготовлены фабрикой Союз из устойчивого к солнечным лучам и прочного к фзическим воздействиям пластика. Все направляющие - Blum с доводчиками. Высота верхних модулей изготовленной кухни увеличена до 90см. Под верхими модулями установлены светильники для подсветки рабочей зоны кухни.",
+      "images": [
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_fasady_chrnyj_plyus_bezhevyj-1.jpg",
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_fasady_chrnyj_plyus_bezhevyj-2.jpg",
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_fasady_chrnyj_plyus_bezhevyj-3.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/uglovaya_kuhnya_fasady_chrnyj_plyus_bezhevyj-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/uglovaya_kuhnya_s_kamennoj_stoleshnicej/",
+      "slug": "uglovaya_kuhnya_s_kamennoj_stoleshnicej",
+      "title": "Угловая кухня с каменной столешницей",
+      "category": "kuhni",
+      "short": "Размер 2м х 3м 30 см\n Фасады пластик глянцевый ваниль и фисташка\n Столешница акриловый камень Самсунг\n Цена от 143000",
+      "price": "Цена от 143000",
+      "description": "Кухня изготовлена для квартиры стандартной планировки \"Чешка\" в панельном доме. Площадь кухни 9м2, Мебель для кухни в угловом исполнении позволяет компактно разместить большое количество предметов бытовой техники и организовать удобные места хранения для кухонной посуды и приборов.",
+      "images": [
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_s_kamennoj_stoleshnicej-1.jpg",
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_s_kamennoj_stoleshnicej-2.jpg",
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_s_kamennoj_stoleshnicej-3.jpg",
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_s_kamennoj_stoleshnicej-4.jpg",
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_s_kamennoj_stoleshnicej-5.jpg",
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_s_kamennoj_stoleshnicej-6.jpg",
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_s_kamennoj_stoleshnicej-7.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/uglovaya_kuhnya_s_kamennoj_stoleshnicej-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/kuhnya-s-barnoj-stojkoj-v-kvartire-studii/",
+      "slug": "kuhnya-s-barnoj-stojkoj-v-kvartire-studii",
+      "title": "Кухня с барной стойкой в квартире-студии",
+      "category": "kuhni",
+      "short": "Высота навесных шкафчиков:\n920 мм\n Фасад: пластик в алюминиевом уголке\n Цена от 36 000 руб",
+      "price": "Цена от 36 000 руб",
+      "description": "Маленькая кухня с барной стойкой для однокомнатной квартиры- студии. высокие навесные шкафчики и низкая тумба вдоль окна значительно увеличивают зону хранения. Стойка зрительно отделяет функциональную часть — кухню, служит местом приема пищи, не загромождая пространство. Высота навесных шкафчиков: 920 мм Фасад: пластик в алюминиевом уголке Размер кухни: 1700×2300 мм Размер барной стойки: 1200×550×1100 мм",
+      "images": [
+        "assets/img/catalog/kuhni/kuhnya-s-barnoj-stojkoj-v-kvartire-studii-1.jpg",
+        "assets/img/catalog/kuhni/kuhnya-s-barnoj-stojkoj-v-kvartire-studii-2.jpg",
+        "assets/img/catalog/kuhni/kuhnya-s-barnoj-stojkoj-v-kvartire-studii-3.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/kuhnya-s-barnoj-stojkoj-v-kvartire-studii-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/kuhonnyj-mebelnyi-garnitur-s-barnoj-stojkoj/",
+      "slug": "kuhonnyj-mebelnyi-garnitur-s-barnoj-stojkoj",
+      "title": "Кухонный мебельный гарнитур с барной стойкой",
+      "category": "kuhni",
+      "short": "Размер кухни - 12м2\n Фасады - МДФ в пленке Зебрано глянцевые\n Столешница - влагостойкая, 38мм, пластик Арпа 3226 Тускус черный\n Цена - от 85000 руб",
+      "price": "Цена - от 85000 руб",
+      "description": "Все больше пользуются популярностью кухонные мебельные гарнитуры в эко-стиле. Фасады МДФ из пленки «Зебрано» делают эту мебель максимально уютной и необычной. Смелое использование декоративного фона подчеркнет индивидуальность владельца. Стеклянная панель с фотопечатью и подсветкой дает комфортное освещение темного угла. Кухня изготовлена для квартиры с кухней - гостинной по индивидуальному проекту",
+      "images": [
+        "assets/img/catalog/kuhni/kuhonnyj-mebelnyi-garnitur-s-barnoj-stojkoj-1.jpg",
+        "assets/img/catalog/kuhni/kuhonnyj-mebelnyi-garnitur-s-barnoj-stojkoj-2.jpg",
+        "assets/img/catalog/kuhni/kuhonnyj-mebelnyi-garnitur-s-barnoj-stojkoj-3.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/kuhonnyj-mebelnyi-garnitur-s-barnoj-stojkoj-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/kuhnya_po_trm_storonam_svetlyj_dub_i_tmnyj_oreh/",
+      "slug": "kuhnya_po_trm_storonam_svetlyj_dub_i_tmnyj_oreh",
+      "title": "Кухня по трём сторонам светлый дуб и тёмный орех",
+      "category": "kuhni",
+      "short": "Размер 9м2\n Фасады МДФ в пленке светлое дерево\n Столешница влагостойкая 38мм Травертин римский\n Цена от 95000",
+      "price": "Цена от 95000",
+      "description": "Кухня изготовлена для большой семьи, кухонное помещение и гостиная объеденены между собой. Расположение столешницы в кухонной мебели по трем сторонам позволяет удобно расположить кухонную технику организовать удобное пространство для приготовления пищи, дополнительные кухонные модули, расположенные вдоль окна и пенал со встроенным духовым шкафом обеспечивают комфортное хранение кухонной посуды и приборов. Расположение духового шкафа в пенале на уровне глаз облегчает готовку и уход за ним.",
+      "images": [
+        "assets/img/catalog/kuhni/kuhnya_po_trm_storonam_svetlyj_dub_i_tmnyj_oreh-1.jpg",
+        "assets/img/catalog/kuhni/kuhnya_po_trm_storonam_svetlyj_dub_i_tmnyj_oreh-2.jpg",
+        "assets/img/catalog/kuhni/kuhnya_po_trm_storonam_svetlyj_dub_i_tmnyj_oreh-3.jpg",
+        "assets/img/catalog/kuhni/kuhnya_po_trm_storonam_svetlyj_dub_i_tmnyj_oreh-4.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/kuhnya_po_trm_storonam_svetlyj_dub_i_tmnyj_oreh-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/kuhnya_s_fasadami_massiv/",
+      "slug": "kuhnya_s_fasadami_massiv",
+      "title": "Кухня с фасадами массив",
+      "category": "kuhni",
+      "short": "Цена от 30 000 руб",
+      "price": "Цена от 30 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/kuhni/kuhnya_s_fasadami_massiv-1.jpg",
+        "assets/img/catalog/kuhni/kuhnya_s_fasadami_massiv-2.jpg",
+        "assets/img/catalog/kuhni/kuhnya_s_fasadami_massiv-3.jpg",
+        "assets/img/catalog/kuhni/kuhnya_s_fasadami_massiv-4.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/kuhnya_s_fasadami_massiv-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/uglovaya_kuhnya_kapuchino_i_venge/",
+      "slug": "uglovaya_kuhnya_kapuchino_i_venge",
+      "title": "Угловая кухня капучино и венге",
+      "category": "kuhni",
+      "short": "Цена от 38 000 руб",
+      "price": "Цена от 38 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_kapuchino_i_venge-1.jpg",
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_kapuchino_i_venge-2.jpg",
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_kapuchino_i_venge-3.jpg",
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_kapuchino_i_venge-4.jpg",
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_kapuchino_i_venge-5.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/uglovaya_kuhnya_kapuchino_i_venge-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/oranzhevaya_uglovaya_kuhnya/",
+      "slug": "oranzhevaya_uglovaya_kuhnya",
+      "title": "Оранжевая угловая кухня",
+      "category": "kuhni",
+      "short": "Цена от 38 000 руб",
+      "price": "Цена от 38 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/kuhni/oranzhevaya_uglovaya_kuhnya-1.jpg",
+        "assets/img/catalog/kuhni/oranzhevaya_uglovaya_kuhnya-2.jpg",
+        "assets/img/catalog/kuhni/oranzhevaya_uglovaya_kuhnya-3.jpg",
+        "assets/img/catalog/kuhni/oranzhevaya_uglovaya_kuhnya-4.jpg",
+        "assets/img/catalog/kuhni/oranzhevaya_uglovaya_kuhnya-5.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/oranzhevaya_uglovaya_kuhnya-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/linejnaya_kuhnya_vybelennyj_dub_s_venge/",
+      "slug": "linejnaya_kuhnya_vybelennyj_dub_s_venge",
+      "title": "Линейная кухня выбеленный дуб с венге",
+      "category": "kuhni",
+      "short": "Цена от 35 000 руб",
+      "price": "Цена от 35 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/kuhni/linejnaya_kuhnya_vybelennyj_dub_s_venge-1.jpg",
+        "assets/img/catalog/kuhni/linejnaya_kuhnya_vybelennyj_dub_s_venge-2.jpg",
+        "assets/img/catalog/kuhni/linejnaya_kuhnya_vybelennyj_dub_s_venge-3.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/linejnaya_kuhnya_vybelennyj_dub_s_venge-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/bolshaya_uglovaya_kuhnya_s_bordovymi_glyancevymi_fasadami/",
+      "slug": "bolshaya_uglovaya_kuhnya_s_bordovymi_glyancevymi_fasadami",
+      "title": "Большая угловая кухня с бордовыми глянцевыми фасадами",
+      "category": "kuhni",
+      "short": "Цена от 38 000 руб",
+      "price": "Цена от 38 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/kuhni/bolshaya_uglovaya_kuhnya_s_bordovymi_glyancevymi_fasadami-1.jpg",
+        "assets/img/catalog/kuhni/bolshaya_uglovaya_kuhnya_s_bordovymi_glyancevymi_fasadami-2.jpg",
+        "assets/img/catalog/kuhni/bolshaya_uglovaya_kuhnya_s_bordovymi_glyancevymi_fasadami-3.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/bolshaya_uglovaya_kuhnya_s_bordovymi_glyancevymi_fasadami-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/malenkaya_kuhnya_krasnyj_i_belyj/",
+      "slug": "malenkaya_kuhnya_krasnyj_i_belyj",
+      "title": "Маленькая кухня красный и белый",
+      "category": "kuhni",
+      "short": "Цена от 30 000 руб",
+      "price": "Цена от 30 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/kuhni/malenkaya_kuhnya_krasnyj_i_belyj-1.jpg",
+        "assets/img/catalog/kuhni/malenkaya_kuhnya_krasnyj_i_belyj-2.jpg",
+        "assets/img/catalog/kuhni/malenkaya_kuhnya_krasnyj_i_belyj-3.jpg",
+        "assets/img/catalog/kuhni/malenkaya_kuhnya_krasnyj_i_belyj-4.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/malenkaya_kuhnya_krasnyj_i_belyj-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/kuhnya_sovmewennaya_s_gostinoj/",
+      "slug": "kuhnya_sovmewennaya_s_gostinoj",
+      "title": "Кухня, совмещенная с гостиной",
+      "category": "kuhni",
+      "short": "Цена от 30 000 руб",
+      "price": "Цена от 30 000 руб",
+      "description": "Лаконичный и изящный кухонный гарнитур, построенный на классическом сочетании венге и светло-бежевого. Металлические дверные ручки усиливают контраст и оригинальность комплекта, а столешница мраморной окраски добавляет гарнитуру классическое настроение. Мягкая мебель и обеденный стол в делают образ законченным.",
+      "images": [
+        "assets/img/catalog/kuhni/kuhnya_sovmewennaya_s_gostinoj-1.png"
+      ],
+      "cover": "assets/img/catalog/kuhni/kuhnya_sovmewennaya_s_gostinoj-1.png"
+    },
+    {
+      "link": "/katalog/kuhni/uglovaya_kuhnya_zhltyj_i_venge/",
+      "slug": "uglovaya_kuhnya_zhltyj_i_venge",
+      "title": "Угловая кухня жёлтый и венге",
+      "category": "kuhni",
+      "short": "Цена от 38 000 руб",
+      "price": "Цена от 38 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_zhltyj_i_venge-1.jpg",
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_zhltyj_i_venge-2.jpg",
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_zhltyj_i_venge-3.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/uglovaya_kuhnya_zhltyj_i_venge-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/uglovaya_kuhnya_fasady_plastik_cvet_krasnoe_derevo_stoleshnica_iskusstvennyj_kamen/",
+      "slug": "uglovaya_kuhnya_fasady_plastik_cvet_krasnoe_derevo_stoleshnica_iskusstvennyj_kamen",
+      "title": "Угловая кухня фасады пластик цвет красное дерево, столешница искусственный камень",
+      "category": "kuhni",
+      "short": "Цена от 94 300 руб",
+      "price": "Цена от 94 300 руб",
+      "description": "Кухонный гарнитур для кухни 12м2. Материалы: ЛДСП Эггер Махагон, пластик Арпа матовый, столешница - искусственный камень Самсунг, ручки Jet, петли и выдвижные ящики - Blum. Цена кухни от 94300 руб с доставкой и монтажом. Отзыв клиента: Кухней очень довольны, места много, материал практичный, столешница из искуственного камня легкая в уходе. Духовка, совмещенная с микроволновкой, расположена на удобной высоте. Посудомоечная машина рядом с мойкой - удобно загружать и выгружать посуду. После кухни прямой планировки было немного сложно привыкнуть к планировке угловой, нужно было найти удобное место для крючков для кухонных полотенец и прихваток.",
+      "images": [
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_fasady_plastik_cvet_krasnoe_derevo_stoleshnica_iskusstvennyj_kamen-1.jpg",
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_fasady_plastik_cvet_krasnoe_derevo_stoleshnica_iskusstvennyj_kamen-2.jpg",
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_fasady_plastik_cvet_krasnoe_derevo_stoleshnica_iskusstvennyj_kamen-3.jpg",
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_fasady_plastik_cvet_krasnoe_derevo_stoleshnica_iskusstvennyj_kamen-4.jpg",
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_fasady_plastik_cvet_krasnoe_derevo_stoleshnica_iskusstvennyj_kamen-5.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/uglovaya_kuhnya_fasady_plastik_cvet_krasnoe_derevo_stoleshnica_iskusstvennyj_kamen-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/uglovaya-glyancevaya-kuhnya/",
+      "slug": "uglovaya-glyancevaya-kuhnya",
+      "title": "Угловая кухня с глянцевыми фасадами аркилайн",
+      "category": "kuhni",
+      "short": "Размер: 4000×2000 мм\n Навесные шкафчики: 720 мм\n Цена от 38 000 руб",
+      "price": "Цена от 38 000 руб",
+      "description": "Современный дизайн этого кухонного гарнитура способен вдохновить на самые невероятные кулинарные подвиги. Глянцевая поверхность дверец и рабочая поверхность «под мрамор» создают ощущение торжественности. Но главное в этом комплекте, конечно, удачное сочетание черного и красного цветов, которые несомненно подчеркнут ваш безупречный вкус. Большая удобная угловая кухня с глянцевыми фасадами аркилайн. Размер: 4000×2000 мм. Высота навесных шкафчиков: 720 мм.",
+      "images": [
+        "assets/img/catalog/kuhni/uglovaya-glyancevaya-kuhnya-1.png"
+      ],
+      "cover": "assets/img/catalog/kuhni/uglovaya-glyancevaya-kuhnya-1.png"
+    },
+    {
+      "link": "/katalog/kuhni/kuhnya-4200/",
+      "slug": "kuhnya-4200",
+      "title": "Кухня 4200мм",
+      "category": "kuhni",
+      "short": "Высота навесных шкафов: 960мм\n Фасады: массив\n Цена от 30 000 руб",
+      "price": "Цена от 30 000 руб",
+      "description": "Элегантный кухонный гарнитур с вместительными шкафчиками разной конструкции. Оригинальные вставки из цветного стекла на дверцах добавляют строгому стилю комплекта легкое настроение. Рабочая кухонная панель светлого цвета создает необходимый контраст и зрительно увеличивает пространство. Длина: 4200 мм. Высота навесных шкафов: 960 мм. Столешница: пластик. Фасады: массив, итальянского производства.",
+      "images": [
+        "assets/img/catalog/kuhni/kuhnya-4200-1.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/kuhnya-4200-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/malenkaya_kuhnya_oranzhevyj_s_sinim/",
+      "slug": "malenkaya_kuhnya_oranzhevyj_s_sinim",
+      "title": "Маленькая кухня оранжевый с синим",
+      "category": "kuhni",
+      "short": "Цена от 30 000 руб",
+      "price": "Цена от 30 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/kuhni/malenkaya_kuhnya_oranzhevyj_s_sinim-1.jpg",
+        "assets/img/catalog/kuhni/malenkaya_kuhnya_oranzhevyj_s_sinim-2.jpg",
+        "assets/img/catalog/kuhni/malenkaya_kuhnya_oranzhevyj_s_sinim-3.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/malenkaya_kuhnya_oranzhevyj_s_sinim-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/malenkaya_uglovaya_kuhnya_zelnyj_s_belym/",
+      "slug": "malenkaya_uglovaya_kuhnya_zelnyj_s_belym",
+      "title": "Маленькая угловая кухня зелёный с белым",
+      "category": "kuhni",
+      "short": "Цена от 30 000 руб",
+      "price": "Цена от 30 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/kuhni/malenkaya_uglovaya_kuhnya_zelnyj_s_belym-1.jpg",
+        "assets/img/catalog/kuhni/malenkaya_uglovaya_kuhnya_zelnyj_s_belym-2.jpg",
+        "assets/img/catalog/kuhni/malenkaya_uglovaya_kuhnya_zelnyj_s_belym-3.jpg",
+        "assets/img/catalog/kuhni/malenkaya_uglovaya_kuhnya_zelnyj_s_belym-4.jpg",
+        "assets/img/catalog/kuhni/malenkaya_uglovaya_kuhnya_zelnyj_s_belym-5.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/malenkaya_uglovaya_kuhnya_zelnyj_s_belym-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/uglovaya_kuhnya_vanil_i_oliva/",
+      "slug": "uglovaya_kuhnya_vanil_i_oliva",
+      "title": "Угловая кухня ваниль и олива",
+      "category": "kuhni",
+      "short": "Цена от 38 000 руб",
+      "price": "Цена от 38 000 руб",
+      "description": "Для изготовления кухни использованы материалы: ЛДСП ваниль, фасады в пленке МДФ ваниль и оливковый, Столешницв влагостойкая 38мм",
+      "images": [
+        "assets/img/catalog/kuhni/uglovaya_kuhnya_vanil_i_oliva-1.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/uglovaya_kuhnya_vanil_i_oliva-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/linejnaya_kuhnya_fasady_mdf_v_plnke_pvh_cvet_salatovyj/",
+      "slug": "linejnaya_kuhnya_fasady_mdf_v_plnke_pvh_cvet_salatovyj",
+      "title": "Линейная кухня фасады МДФ в плёнке ПВХ цвет салатовый",
+      "category": "kuhni",
+      "short": "Цена от 30 000 руб",
+      "price": "Цена от 30 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/kuhni/linejnaya_kuhnya_fasady_mdf_v_plnke_pvh_cvet_salatovyj-1.jpg",
+        "assets/img/catalog/kuhni/linejnaya_kuhnya_fasady_mdf_v_plnke_pvh_cvet_salatovyj-2.jpg",
+        "assets/img/catalog/kuhni/linejnaya_kuhnya_fasady_mdf_v_plnke_pvh_cvet_salatovyj-3.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/linejnaya_kuhnya_fasady_mdf_v_plnke_pvh_cvet_salatovyj-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/sinyaya_linejnaya_kuhnya/",
+      "slug": "sinyaya_linejnaya_kuhnya",
+      "title": "Синяя линейная кухня",
+      "category": "kuhni",
+      "short": "Цена от 30 000 руб",
+      "price": "Цена от 30 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/kuhni/sinyaya_linejnaya_kuhnya-1.jpg",
+        "assets/img/catalog/kuhni/sinyaya_linejnaya_kuhnya-2.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/sinyaya_linejnaya_kuhnya-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/zelnaya_uglovaya_kuhnya/",
+      "slug": "zelnaya_uglovaya_kuhnya",
+      "title": "Зелёная угловая кухня",
+      "category": "kuhni",
+      "short": "Цена от 35 000 руб",
+      "price": "Цена от 35 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/kuhni/zelnaya_uglovaya_kuhnya-1.jpg",
+        "assets/img/catalog/kuhni/zelnaya_uglovaya_kuhnya-2.jpg",
+        "assets/img/catalog/kuhni/zelnaya_uglovaya_kuhnya-3.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/zelnaya_uglovaya_kuhnya-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/fioletovaya_pryamaya_kuhnya/",
+      "slug": "fioletovaya_pryamaya_kuhnya",
+      "title": "Фиолетовая прямая кухня",
+      "category": "kuhni",
+      "short": "Цена от 30 000 руб",
+      "price": "Цена от 30 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/kuhni/fioletovaya_pryamaya_kuhnya-1.jpg",
+        "assets/img/catalog/kuhni/fioletovaya_pryamaya_kuhnya-2.jpg",
+        "assets/img/catalog/kuhni/fioletovaya_pryamaya_kuhnya-3.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/fioletovaya_pryamaya_kuhnya-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/kuhnya_dlya_hruwevki/",
+      "slug": "kuhnya_dlya_hruwevki",
+      "title": "Кухня для хрущевки",
+      "category": "kuhni",
+      "short": "Размер: 1700×2350\n Высота навесных шкафчиков: 940 мм\n Цена от 30 000 руб",
+      "price": "Цена от 30 000 руб",
+      "description": "Кухонный гарнитур для любителей лаконичности и законченности. Ровные линии дизайна здесь прекрасно сочетаются с цветовой гаммой мебельного комплекта. Ни на что не похожий оригинальный внешний вид этой мебели украсит любое помещение. Качественная фурнитура и продуманный подход к сборке обеспечат долгую и надежную работу всех подвижных частей конструкции. Кухня для хрущевки. Размер: 1700×2350. Высота навесных шкафчиков: 940 мм.",
+      "images": [
+        "assets/img/catalog/kuhni/kuhnya_dlya_hruwevki-1.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/kuhnya_dlya_hruwevki-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/kuhnya_s_fasadami_mdf/",
+      "slug": "kuhnya_s_fasadami_mdf",
+      "title": "Кухня с фасадами МДФ",
+      "category": "kuhni",
+      "short": "Размер: 2000×3000\n Высота навесных шкафов: 920 мм\n Цена от 30 000 руб",
+      "price": "Цена от 30 000 руб",
+      "description": "Кухня в великолепном классическом исполнении с фасадами МДФ. Вне зависимости от того, любите ли вы готовить на кухне великолепные блюда или же преимущественно проводить здесь уютные вечера в кругу семьи, такая обстановка всегда будет улучшать ваше настроение. Благородный орнамент на дверцах и насыщенный цвет гарнитура делают его уникальным и неповторимым. Размер: 2000×3000. Высота навесных шкафов: 920 мм.",
+      "images": [
+        "assets/img/catalog/kuhni/kuhnya_s_fasadami_mdf-1.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/kuhnya_s_fasadami_mdf-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/kuhnya_uglovaya3201/",
+      "slug": "kuhnya_uglovaya3201",
+      "title": "Кухня угловая",
+      "category": "kuhni",
+      "short": "Фасады МДФ\n Размер: 1900×2850\n Высота навесных шкафов: 920 мм\n Цена от 30 000 руб",
+      "price": "Цена от 30 000 руб",
+      "description": "Классический стиль в сочетании с необычными цветами в интерьере — одно из наиболее востребованных сегодня направлений: строгие геометрические линии, максимальная функциональность и глубокий цвет окраски дерева. Безукоризненная отделка и правильный подбор фурнитуры делают этот гарнитур настоящей находкой для хозяйки. Отдельным штрихом является столешница кремового цвета, дополняющая гарнитур необходимым акцентом. Фасады МДФ. Размер: 1900×2850. Высота навесных шкафов: 920 мм.",
+      "images": [
+        "assets/img/catalog/kuhni/kuhnya_uglovaya3201-1.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/kuhnya_uglovaya3201-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/belaya_uglovaya_kuhnya/",
+      "slug": "belaya_uglovaya_kuhnya",
+      "title": "Белая угловая кухня",
+      "category": "kuhni",
+      "short": "Цена от 35 000 руб",
+      "price": "Цена от 35 000 руб",
+      "description": "Белый цвет способен добавить элегантности любому мебельному решению. Данный случай — не исключение. Кухня, выполненная в этом цвете, смотрится изящно и стильно. Кроме того, белый цвет зрительно увеличивает пространство, поэтому данный вариант подойдет также для кухни небольшого размера. Оригинальная фурнитура завершает неповторимый облик комплекта.",
+      "images": [
+        "assets/img/catalog/kuhni/belaya_uglovaya_kuhnya-1.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/belaya_uglovaya_kuhnya-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/kuhonnyj_garnitur_iz_massiva/",
+      "slug": "kuhonnyj_garnitur_iz_massiva",
+      "title": "Кухонный гарнитур из массива",
+      "category": "kuhni",
+      "short": "Размер: 2100×2600\n Цена от 30 000 руб",
+      "price": "Цена от 30 000 руб",
+      "description": "Кухонный гарнитур, главная отличительная черта которого — благородство исполнения. Изящные линии силуэта, характерный орнамент на дверцах и глубокий коричневый оттенок мебельного комплекта говорят сами за себя. Светло-бежевая рабочая панель создает необходимый контраст. Дверцы из массива с орнаментом-решеткой создают дополнительное ощущение уюта. Размер: 2100×2600.",
+      "images": [
+        "assets/img/catalog/kuhni/kuhonnyj_garnitur_iz_massiva-1.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/kuhonnyj_garnitur_iz_massiva-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/kuhnya_uglovaya_2700h3200/",
+      "slug": "kuhnya_uglovaya_2700h3200",
+      "title": "Кухня угловая 2700х3200",
+      "category": "kuhni",
+      "short": "Размер: 2700×3200\n Высота навесных шкафов: 920\n Цена от 38 000 руб",
+      "price": "Цена от 38 000 руб",
+      "description": "Отличное решение для просторной кухни. Оригинальное исполнение дизайна, высокая функциональность и продуманная работа с деталями создают необходимое ощущение уюта. Грамотная работа с цветом и рабочая панель светлого оттенка выделяют эту кухню из множества других. Размер: 2700×3200. Высота навесных шкафов: 920.",
+      "images": [
+        "assets/img/catalog/kuhni/kuhnya_uglovaya_2700h3200-1.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/kuhnya_uglovaya_2700h3200-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/kuhnya_uglovaya_3000h1800/",
+      "slug": "kuhnya_uglovaya_3000h1800",
+      "title": "Кухня угловая 3000х1800",
+      "category": "kuhni",
+      "short": "Размер: 3000×1800\n Высота навесных шкафчиков: 720 мм\n Цена от 38 000 руб",
+      "price": "Цена от 38 000 руб",
+      "description": "Кухонный гарнитур, в котором цвет решает всё. Для тех, кто не боится смелых экспериментов и с серыми буднями предпочитает бороться любыми средствами — например, ярким дизайном своей кухни. Работая над внешним видом гарнитура, дизайнеры не забыли и про функциональность мебели: множество отделений, шкафчиков и полок делают кухню функциональной и удобной. Размер: 3000×1800. Высота навесных шкафчиков: 720 мм.",
+      "images": [
+        "assets/img/catalog/kuhni/kuhnya_uglovaya_3000h1800-1.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/kuhnya_uglovaya_3000h1800-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/kuhonnyj_garnitur/",
+      "slug": "kuhonnyj_garnitur",
+      "title": "Кухонный гарнитур",
+      "category": "kuhni",
+      "short": "Размер: 1400×3220\n Высота навесных шкафчиков: 720\n Цена от 30 000 руб",
+      "price": "Цена от 30 000 руб",
+      "description": "Кухонный гарнитур, построенный на классическом сочетании черного и белого. Глянцевые дверки усиливают контраст и оригинальность комплекта, а столешница мраморной окраски добавляет гарнитуру классическое настроение. Вместительные шкафчики различной конфигурации делают кухонный комплект максимально утилитарным. Размер: 1400×3220. Высота навесных шкафчиков: 720.",
+      "images": [
+        "assets/img/catalog/kuhni/kuhonnyj_garnitur-1.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/kuhonnyj_garnitur-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/kuhnya_uglovaya_2200h1400/",
+      "slug": "kuhnya_uglovaya_2200h1400",
+      "title": "Кухня угловая 2200х1400",
+      "category": "kuhni",
+      "short": "Высота навесных шкафчиков: 900\n Цена от 38 000 руб",
+      "price": "Цена от 38 000 руб",
+      "description": "Угловой кухонный комплект идеально подойдет для тех, кто ценит сочетание удобства и смелого дизайна. Минимум деталей, четкие геометрические линии и высокая функциональность позволяют гарнитуру вписаться в любую, даже самую маленькую кухню. Удачное сочетание серебристого и синего цветов создают особый стиль гарнитура. Безукоризненная отделка фурнитуры и наличие максимально возможного количества полок и ящиков делают кухню максимально удобной. Размер: 2200×1400. Высота навесных шкафчиков: 900.",
+      "images": [
+        "assets/img/catalog/kuhni/kuhnya_uglovaya_2200h1400-1.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/kuhnya_uglovaya_2200h1400-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/kuhonnyj_garnitur_dlya_chastnogo_doma/",
+      "slug": "kuhonnyj_garnitur_dlya_chastnogo_doma",
+      "title": "Кухонный гарнитур для частного дома",
+      "category": "kuhni",
+      "short": "Размер кухонной мебели: 5850×2200\n Цена от 30 000 руб",
+      "price": "Цена от 30 000 руб",
+      "description": "Кухонный гарнитур для частного дома в классическом стиле часто становится оптимальным решением при выборе будущей мебели. Данный комплект отвечает всем запросам любителей классического стиля: утонченные линии, глубокие тона и уравновешенность силуэтов. Ваша кухня легко приобретет классический облик и при этом сохранит свою индивидуальность. В угловом шкафчике спрятался обогревательный котел. Размер кухонной мебели: 5850×2200.",
+      "images": [
+        "assets/img/catalog/kuhni/kuhonnyj_garnitur_dlya_chastnogo_doma-1.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/kuhonnyj_garnitur_dlya_chastnogo_doma-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/kuhnya_pryamaya/",
+      "slug": "kuhnya_pryamaya",
+      "title": "Кухня прямая",
+      "category": "kuhni",
+      "short": "Длина: 3000 мм\n Цена от 30 000 руб",
+      "price": "Цена от 30 000 руб",
+      "description": "Необычный кухонный гарнитур для любителей насыщенных цветов в интерьере. Ровные линии дизайна комплекта идеально сочетаются с выбранной цветовой палитрой гарнитура. Рабочая панель коричневого цвета придает дополнительное ощущение естественности и уюта. Ни на что не похожий стиль этой мебели украсит любое помещение. Длина: 3000 мм.",
+      "images": [
+        "assets/img/catalog/kuhni/kuhnya_pryamaya-1.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/kuhnya_pryamaya-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/kuhnya_uglovaya_3200h1900/",
+      "slug": "kuhnya_uglovaya_3200h1900",
+      "title": "Кухня угловая 3200х1900",
+      "category": "kuhni",
+      "short": "Высота навесных шкафчиков: 920мм\n Цена от 35 000 руб",
+      "price": "Цена от 35 000 руб",
+      "description": "Пространственная свобода, простота линий и уравновешенный стиль этого кухонного гарнитура как нельзя лучше подойдет ценителям изящных дизайнерских решений. Оригинальный цвет панелей не утомляет глаз, поэтому такая кухня легко станет не только местом для приготовления еды и семейных обедов, но и для отдыха и расслабления. Размер: 3200×1900. Высота навесных шкафчиков: 920 мм.",
+      "images": [
+        "assets/img/catalog/kuhni/kuhnya_uglovaya_3200h1900-1.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/kuhnya_uglovaya_3200h1900-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/kuhnya_uglovaya_1700h2800/",
+      "slug": "kuhnya_uglovaya_1700h2800",
+      "title": "Кухня угловая 1700х2800",
+      "category": "kuhni",
+      "short": "Высота навесных шкафчиков: 920мм\n Подходит для кухни 8—9 м 2 \n Цена от 35 000 руб",
+      "price": "Цена от 35 000 руб",
+      "description": "Совершить виртуальный тур, посмотреть мебель и оформление помещения можно по ссылке . Максимально вместительный и многофактурный кухонный гарнитур, который подойдет даже для небольшой кухни. Удачное сочетание светлых и темных оттенков придают гармоничность и завершенность образу. Отдельное внимание уделено фурнитуре, дверным ручкам, а также материалу дверец: часть из них сделаны из матового стекла, что позволяет удачно расставить акценты всего образа. Кухня угловая 1700×2800. Высота навесных шкафчиков 920 мм. Подходит для кухни 8—9м².",
+      "images": [
+        "assets/img/catalog/kuhni/kuhnya_uglovaya_1700h2800-1.jpg",
+        "assets/img/catalog/kuhni/kuhnya_uglovaya_1700h2800-2.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/kuhnya_uglovaya_1700h2800-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/uglovaya_kuhnya/",
+      "slug": "uglovaya_kuhnya",
+      "title": "Угловая кухня",
+      "category": "kuhni",
+      "short": "Размер: 3250×1950\n Высота навесных шкафчиков: 720мм\n Цена от 38 000 руб",
+      "price": "Цена от 38 000 руб",
+      "description": "Прекрасный вариант для тех, кто предпочитает простые и лаконичные решения. Отличительная особенность кухонного гарнитура — гармоничное белого и персикового цветов. Функциональность, удобство и долговечность использования комплекта мебели обеспечивается за счет грамотного подбора и монтажа фурнитуры. Размер: 3250×1950. Высота навесных шкафчиков: 720мм.",
+      "images": [
+        "assets/img/catalog/kuhni/uglovaya_kuhnya-1.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/uglovaya_kuhnya-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/kuhnya-2850/",
+      "slug": "kuhnya-2850",
+      "title": "Линейная кухня 2850",
+      "category": "kuhni",
+      "short": "Высота навесных шкафчиков: 880\n Цена от 30 000 руб",
+      "price": "Цена от 30 000 руб",
+      "description": "Экономичное и простое решение для небольшой кухни. Ровные линии дизайна соединяются с высокой функциональностью: несколько вместительных закрытых шкафчиков делают образ кухни завершенным. Бежевый цвет и оригинальные дверные ручки удачно сочетаются с рабочей панелью серебристого цвета. Линейная кухня: 2850. Высота навесных шкафчиков: 880.",
+      "images": [
+        "assets/img/catalog/kuhni/kuhnya-2850-1.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/kuhnya-2850-1.jpg"
+    },
+    {
+      "link": "/katalog/kuhni/kuhnya-uglovaya-1900-2850/",
+      "slug": "kuhnya-uglovaya-1900-2850",
+      "title": "Угловая кухня 1900х2850",
+      "category": "kuhni",
+      "short": "Dысота навесных шкафов: 850\n Цена от 35 000 руб",
+      "price": "Цена от 35 000 руб",
+      "description": "Смелое кухонное решение для настоящей блондинки. Яркий цвет и глянцевая поверхность шкафчиков создают собственный, неповторимый характер гарнитура и определяет общее настроение кухонного пространства. Доминирование закрытых шкафчиков дополняет комплекту необходимую лаконичность. Определенно, такой гарнитур будет настраивать свою хозяйку на самые смелые кулинарные решения. Размер: 1900×2850. Высота навесных шкафов: 850.",
+      "images": [
+        "assets/img/catalog/kuhni/kuhnya-uglovaya-1900-2850-1.jpg"
+      ],
+      "cover": "assets/img/catalog/kuhni/kuhnya-uglovaya-1900-2850-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/vstroennyj_shkaf_kupe_raumplus_v_detskoj/",
+      "slug": "vstroennyj_shkaf_kupe_raumplus_v_detskoj",
+      "title": "Встроенный шкаф купе Raumplus в детской",
+      "category": "shkafykupe",
+      "short": "Шкаф купе для детской Raumplus, наполнение белый глянец и зеркало\n Цена от 22 000 руб",
+      "price": "Цена от 22 000 руб",
+      "description": "Большой трехстворчатый шкаф-купе с профилем Raumplus изготовлен на заказ для детской комнаты. Широкие двери обеспечивают полный доступ к полкам и ящикам внутри шкафа, белый глянец на дверях-купе отражая свет визуально расширеет пространство, так же как и зеркальная дверь.",
+      "images": [
+        "assets/img/catalog/shkafykupe/vstroennyj_shkaf_kupe_raumplus_v_detskoj-1.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/vstroennyj_shkaf_kupe_raumplus_v_detskoj-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/zerkalnyj_shkafkupe_v_prihozhej/",
+      "slug": "zerkalnyj_shkafkupe_v_prihozhej",
+      "title": "Зеркальный шкаф-купе в прихожей",
+      "category": "shkafykupe",
+      "short": "Шкаф-купе Raumplus для прихожей. Наполнение дверей зеркало\n Цена от 25 000 руб",
+      "price": "Цена от 25 000 руб",
+      "description": "Изготовлен на заказ встроенный зеркальный шкаф купе с профилем Raumplus. Зеркало от пола до потолка визуально расширяет прихожую, Обрамление из узкого алюминиевого профиля серебристого цвета и ручкой в форме трубки создает единый ансамбль с интерьером заказчика. Наполнение шкафа купе выполнено из ЛДСП 22мм толщиной. Все торцы оклеены противоударной кромкой. В шкафу предусмотрены вешалка с крючками для повседневной одежды, выдвижные полки для обуви, штанга для хранения одежды и полки.",
+      "images": [
+        "assets/img/catalog/shkafykupe/zerkalnyj_shkafkupe_v_prihozhej-1.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/zerkalnyj_shkafkupe_v_prihozhej-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/shkafkupe_v_prihozhej_s_kozhanymi_vstavkami/",
+      "slug": "shkafkupe_v_prihozhej_s_kozhanymi_vstavkami",
+      "title": "Большой шкаф -купе для прихожей",
+      "category": "shkafykupe",
+      "short": "Шкаф-купе на заказ в нише 2м80см. \n Цена от 25 000 руб",
+      "price": "Цена от 25 000 руб",
+      "description": "Для больших прихожих актуально изготовление мебели на заказ, чтобы максимально практично использовать имеющееся пространство. Большой шкаф купе ля прихожей может быть изготовлен на заказ как отдельно стоящая мебель, так и во встроенном варианте",
+      "images": [
+        "assets/img/catalog/shkafykupe/shkafkupe_v_prihozhej_s_kozhanymi_vstavkami-1.jpg",
+        "assets/img/catalog/shkafykupe/shkafkupe_v_prihozhej_s_kozhanymi_vstavkami-2.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/shkafkupe_v_prihozhej_s_kozhanymi_vstavkami-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/bolshoj_shkafkupe_v_prihozhej/",
+      "slug": "bolshoj_shkafkupe_v_prihozhej",
+      "title": "Большой шкаф-купе в прихожей",
+      "category": "shkafykupe",
+      "short": "Изготовленный на заказ шкаф-купе для длинного коридора. Подходит для панельных домов для трехкомнатных квартир\n Длина шкафа с прихожей 4м 30см\n Цена от 25 000 руб",
+      "price": "Цена от 25 000 руб",
+      "description": "Большой шкаф-купе сс зеркальными дверями. Боковая панель с зеркальной накладкой и зеркальные фасады визуально расширяют длинный и узкий коридор. Четыре полноценных отделения позволят комфортно разместить все вещи большой семьи.",
+      "images": [
+        "assets/img/catalog/shkafykupe/bolshoj_shkafkupe_v_prihozhej-1.jpg",
+        "assets/img/catalog/shkafykupe/bolshoj_shkafkupe_v_prihozhej-2.jpg",
+        "assets/img/catalog/shkafykupe/bolshoj_shkafkupe_v_prihozhej-3.jpg",
+        "assets/img/catalog/shkafykupe/bolshoj_shkafkupe_v_prihozhej-4.jpg",
+        "assets/img/catalog/shkafykupe/bolshoj_shkafkupe_v_prihozhej-5.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/bolshoj_shkafkupe_v_prihozhej-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/bolshoj_shkafkupe_v_prihozhej_fasad_matovoe_steklo/",
+      "slug": "bolshoj_shkafkupe_v_prihozhej_fasad_matovoe_steklo",
+      "title": "Большой шкаф-купе в прихожей, фасад — матовое стекло",
+      "category": "shkafykupe",
+      "short": "Цена от 25 000 руб",
+      "price": "Цена от 25 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/shkafykupe/bolshoj_shkafkupe_v_prihozhej_fasad_matovoe_steklo-1.jpg",
+        "assets/img/catalog/shkafykupe/bolshoj_shkafkupe_v_prihozhej_fasad_matovoe_steklo-2.jpg",
+        "assets/img/catalog/shkafykupe/bolshoj_shkafkupe_v_prihozhej_fasad_matovoe_steklo-3.jpg",
+        "assets/img/catalog/shkafykupe/bolshoj_shkafkupe_v_prihozhej_fasad_matovoe_steklo-4.jpg",
+        "assets/img/catalog/shkafykupe/bolshoj_shkafkupe_v_prihozhej_fasad_matovoe_steklo-5.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/bolshoj_shkafkupe_v_prihozhej_fasad_matovoe_steklo-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/vstroennyj_uglovoj_shkafkupe_s_peskostrujnoj_obrabotkoj_zerkala/",
+      "slug": "vstroennyj_uglovoj_shkafkupe_s_peskostrujnoj_obrabotkoj_zerkala",
+      "title": "Встроенный угловой шкаф-купе с пескоструйной обработкой зеркала",
+      "category": "shkafykupe",
+      "short": "Цена от 25 000 руб",
+      "price": "Цена от 25 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/shkafykupe/vstroennyj_uglovoj_shkafkupe_s_peskostrujnoj_obrabotkoj_zerkala-1.jpg",
+        "assets/img/catalog/shkafykupe/vstroennyj_uglovoj_shkafkupe_s_peskostrujnoj_obrabotkoj_zerkala-2.jpg",
+        "assets/img/catalog/shkafykupe/vstroennyj_uglovoj_shkafkupe_s_peskostrujnoj_obrabotkoj_zerkala-3.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/vstroennyj_uglovoj_shkafkupe_s_peskostrujnoj_obrabotkoj_zerkala-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/vstroennyj_shkafkupe_s_kozhanymi_vstavkami/",
+      "slug": "vstroennyj_shkafkupe_s_kozhanymi_vstavkami",
+      "title": "Встроенный шкаф-купе с кожаными вставками",
+      "category": "shkafykupe",
+      "short": "Цена от 26 000 руб",
+      "price": "Цена от 26 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/shkafykupe/vstroennyj_shkafkupe_s_kozhanymi_vstavkami-1.jpg",
+        "assets/img/catalog/shkafykupe/vstroennyj_shkafkupe_s_kozhanymi_vstavkami-2.jpg",
+        "assets/img/catalog/shkafykupe/vstroennyj_shkafkupe_s_kozhanymi_vstavkami-3.jpg",
+        "assets/img/catalog/shkafykupe/vstroennyj_shkafkupe_s_kozhanymi_vstavkami-4.jpg",
+        "assets/img/catalog/shkafykupe/vstroennyj_shkafkupe_s_kozhanymi_vstavkami-5.jpg",
+        "assets/img/catalog/shkafykupe/vstroennyj_shkafkupe_s_kozhanymi_vstavkami-6.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/vstroennyj_shkafkupe_s_kozhanymi_vstavkami-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/vstroennyj_shkafkupe_v_garderobnoj/",
+      "slug": "vstroennyj_shkafkupe_v_garderobnoj",
+      "title": "Встроенный шкаф-купе в гардеробной",
+      "category": "shkafykupe",
+      "short": "Цена от 22 000 руб",
+      "price": "Цена от 22 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/shkafykupe/vstroennyj_shkafkupe_v_garderobnoj-1.jpg",
+        "assets/img/catalog/shkafykupe/vstroennyj_shkafkupe_v_garderobnoj-2.jpg",
+        "assets/img/catalog/shkafykupe/vstroennyj_shkafkupe_v_garderobnoj-3.jpg",
+        "assets/img/catalog/shkafykupe/vstroennyj_shkafkupe_v_garderobnoj-4.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/vstroennyj_shkafkupe_v_garderobnoj-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/bolshoj_shkafkupe_v_prihozhuyu/",
+      "slug": "bolshoj_shkafkupe_v_prihozhuyu",
+      "title": "Большой шкаф-купе в прихожую",
+      "category": "shkafykupe",
+      "short": "Цена от 22 000 руб",
+      "price": "Цена от 22 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/shkafykupe/bolshoj_shkafkupe_v_prihozhuyu-1.jpg",
+        "assets/img/catalog/shkafykupe/bolshoj_shkafkupe_v_prihozhuyu-2.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/bolshoj_shkafkupe_v_prihozhuyu-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/shkafkupe_v_detskuyu/",
+      "slug": "shkafkupe_v_detskuyu",
+      "title": "Шкаф-купе в детскую",
+      "category": "shkafykupe",
+      "short": "Цена от 22 000 руб",
+      "price": "Цена от 22 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/shkafykupe/shkafkupe_v_detskuyu-1.jpg",
+        "assets/img/catalog/shkafykupe/shkafkupe_v_detskuyu-2.jpg",
+        "assets/img/catalog/shkafykupe/shkafkupe_v_detskuyu-3.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/shkafkupe_v_detskuyu-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/vstroennyj_shkafkupe_s_hudozhestvennym_matirovaniem/",
+      "slug": "vstroennyj_shkafkupe_s_hudozhestvennym_matirovaniem",
+      "title": "Встроенный шкаф-купе с художественным матированием",
+      "category": "shkafykupe",
+      "short": "Цена от 24 000 руб",
+      "price": "Цена от 24 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/shkafykupe/vstroennyj_shkafkupe_s_hudozhestvennym_matirovaniem-1.jpg",
+        "assets/img/catalog/shkafykupe/vstroennyj_shkafkupe_s_hudozhestvennym_matirovaniem-2.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/vstroennyj_shkafkupe_s_hudozhestvennym_matirovaniem-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/shkafkupe_s_uglovym_stellazhem/",
+      "slug": "shkafkupe_s_uglovym_stellazhem",
+      "title": "Шкаф-купе с угловым стеллажем",
+      "category": "shkafykupe",
+      "short": "Цена от 27 000 руб",
+      "price": "Цена от 27 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/shkafykupe/shkafkupe_s_uglovym_stellazhem-1.jpg",
+        "assets/img/catalog/shkafykupe/shkafkupe_s_uglovym_stellazhem-2.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/shkafkupe_s_uglovym_stellazhem-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/shkafkupe_v_spalnyu_s_zalivnym_na_matovom_zerkale/",
+      "slug": "shkafkupe_v_spalnyu_s_zalivnym_na_matovom_zerkale",
+      "title": "Шкаф-купе в спальню с заливным рисунком на матовом зеркале",
+      "category": "shkafykupe",
+      "short": "Цена от 27 000 руб",
+      "price": "Цена от 27 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/shkafykupe/shkafkupe_v_spalnyu_s_zalivnym_na_matovom_zerkale-1.jpg",
+        "assets/img/catalog/shkafykupe/shkafkupe_v_spalnyu_s_zalivnym_na_matovom_zerkale-2.jpg",
+        "assets/img/catalog/shkafykupe/shkafkupe_v_spalnyu_s_zalivnym_na_matovom_zerkale-3.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/shkafkupe_v_spalnyu_s_zalivnym_na_matovom_zerkale-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/vstroennyj_shkafkupe_s_kozhanoj_vstavkoj/",
+      "slug": "vstroennyj_shkafkupe_s_kozhanoj_vstavkoj",
+      "title": "Встроенный шкаф-купе с кожаной вставкой",
+      "category": "shkafykupe",
+      "short": "Размер: 3600×2600×700\n Цена от 27 000 руб",
+      "price": "Цена от 27 000 руб",
+      "description": "Размер: 3600×2600×700",
+      "images": [
+        "assets/img/catalog/shkafykupe/vstroennyj_shkafkupe_s_kozhanoj_vstavkoj-1.jpg",
+        "assets/img/catalog/shkafykupe/vstroennyj_shkafkupe_s_kozhanoj_vstavkoj-2.jpg",
+        "assets/img/catalog/shkafykupe/vstroennyj_shkafkupe_s_kozhanoj_vstavkoj-3.jpg",
+        "assets/img/catalog/shkafykupe/vstroennyj_shkafkupe_s_kozhanoj_vstavkoj-4.jpg",
+        "assets/img/catalog/shkafykupe/vstroennyj_shkafkupe_s_kozhanoj_vstavkoj-5.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/vstroennyj_shkafkupe_s_kozhanoj_vstavkoj-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/wardrobe/",
+      "slug": "wardrobe",
+      "title": "Шкаф-купе",
+      "category": "shkafykupe",
+      "short": "Размер: 2700×450×2600\n Цена от 22 000 руб",
+      "price": "Цена от 22 000 руб",
+      "description": "Шкаф-купе, который отличается лаконичным и оригинальным дизайном: ставка сделана на удачное сочетание контрастных белого и темно-коричневого цветов. Шкаф легко справится с удобным хранением одежды и компактной организацией пространства. Грамотный подбор фурнитуры обеспечивает долгую и надежную работу всех подвижных частей этого предмета мебели. Размер: 2700×450×2600.",
+      "images": [
+        "assets/img/catalog/shkafykupe/wardrobe-1-1.jpg",
+        "assets/img/catalog/shkafykupe/wardrobe-1.jpg",
+        "assets/img/catalog/shkafykupe/wardrobe-2-1.jpg",
+        "assets/img/catalog/shkafykupe/wardrobe-3-1.jpg",
+        "assets/img/catalog/shkafykupe/wardrobe-4-1.jpg",
+        "assets/img/catalog/shkafykupe/wardrobe-5-1.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/wardrobe-1-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/shkafkupe_dlya_odnokomnatnoj_kvartiry_v_yaponskom_stile/",
+      "slug": "shkafkupe_dlya_odnokomnatnoj_kvartiry_v_yaponskom_stile",
+      "title": "Шкаф-купе для однокомнатной квартиры в японском стиле",
+      "category": "shkafykupe",
+      "short": "Размер: 2900×2500×600\n Цена от 25 000 руб",
+      "price": "Цена от 25 000 руб",
+      "description": "Стильное и современное решение шкафа — купе. Минимализм и простота линий удачно дополняются оригинальным цветовым решением в коричневых тонах, создающим ощущение уюта и спокойствия. Барная стойка, выполненная в лаконичном стиле, позволяет выделить в кухне дополнительную лаундж-зону, в которой расположен мягкий уголок в тон всей мебели. Шкаф — купе для однокомнатной квартиры в японском стиле — хрущевки. Размер: 2900×2500×600.",
+      "images": [
+        "assets/img/catalog/shkafykupe/shkafkupe_dlya_odnokomnatnoj_kvartiry_v_yaponskom_stile-1.jpg",
+        "assets/img/catalog/shkafykupe/shkafkupe_dlya_odnokomnatnoj_kvartiry_v_yaponskom_stile-2.jpg",
+        "assets/img/catalog/shkafykupe/shkafkupe_dlya_odnokomnatnoj_kvartiry_v_yaponskom_stile-3.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/shkafkupe_dlya_odnokomnatnoj_kvartiry_v_yaponskom_stile-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/bolshoj_i_vmestitelnyj_shkafkupe/",
+      "slug": "bolshoj_i_vmestitelnyj_shkafkupe",
+      "title": "Большой и вместительный шкаф-купе",
+      "category": "shkafykupe",
+      "short": "Размер: 3000×600×2400\n Цена от 28 000 руб",
+      "price": "Цена от 28 000 руб",
+      "description": "Большой и вместительный шкаф-купе. Простота дизайна в сочетании с высокой функциональностью делают этот шкаф подходящим для комнаты любого размера. Полностью зеркальные двери зрительно увеличивают пространство, а множество полок и отделений внутри шкафа позволяют максимально удобно разместить в нем одежду и другие вещи. Размер: 3000×600×2400.",
+      "images": [
+        "assets/img/catalog/shkafykupe/bolshoj_i_vmestitelnyj_shkafkupe-1.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/bolshoj_i_vmestitelnyj_shkafkupe-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/shkafkupe_s_zerkalom/",
+      "slug": "shkafkupe_s_zerkalom",
+      "title": "Шкаф-купе с зеркалом",
+      "category": "shkafykupe",
+      "short": "Размер: 2500×650×2500\n Цена от 27 000 руб",
+      "price": "Цена от 27 000 руб",
+      "description": "Шкафы-купе вот уже несколько десятилетий успешно справляются с размещением вещей и организацией пространства в доме. Этот универсальный шкаф-купе идеально впишется как в спальню, так и в гостиную. Отсутствие лишних деталей создает собственный неповторимый стиль шкафа, а зеркала на дверцах позволяют зрительно увеличить пространство помещения. Размер: 2500×650×2500.",
+      "images": [
+        "assets/img/catalog/shkafykupe/shkafkupe_s_zerkalom-1.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/shkafkupe_s_zerkalom-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/shkafkupe2/",
+      "slug": "shkafkupe2",
+      "title": "Шкаф-купе",
+      "category": "shkafykupe",
+      "short": "Размер: 1900×600×2400\n Цена от 24 000 руб",
+      "price": "Цена от 24 000 руб",
+      "description": "Необычный и изящный шкаф для женской комнаты. Раздвижной механизм дверей позволяет экономить пространство, поэтому шкаф подойдет как для просторной, так и для небольшой комнаты. Угловые полки на торце шкафа, а также необычный узор (стекло с художественным матированием пескоструйной обработкой)на зеркале завершают образ и создают неповторимый стиль этого предмета мебели. Размер: 1900×600×2400.",
+      "images": [
+        "assets/img/catalog/shkafykupe/shkafkupe2-1.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/shkafkupe2-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/vstroennyj_shkafkupe/",
+      "slug": "vstroennyj_shkafkupe",
+      "title": "Встроенный шкаф-купе",
+      "category": "shkafykupe",
+      "short": "Размер: 3500×2500×700\n Стеллаж: 1100×400×1900\n Цена от 22 000 руб",
+      "price": "Цена от 22 000 руб",
+      "description": "Идеальный мебельный комплект для комнаты в мужском стиле. Комплект отличает отсутствие лишних деталей и глубокие насыщенные темно-коричневые оттенки. Универсальный шкаф-купе позволит разместить в нем максимум вещей, а необычный стеллаж удобно разграничит комнату на пространственные зоны. Размер: 3500×2500×700. Стеллаж: 1100×400×1900.",
+      "images": [
+        "assets/img/catalog/shkafykupe/vstroennyj_shkafkupe-1.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/vstroennyj_shkafkupe-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/shkafkupe_dlya_prihozhej/",
+      "slug": "shkafkupe_dlya_prihozhej",
+      "title": "Шкаф-купе для прихожей",
+      "category": "shkafykupe",
+      "short": "Размер: 1000×500×2200\n Цена от 22 000 руб",
+      "price": "Цена от 22 000 руб",
+      "description": "Универсальный и компактный шкаф-купе для прихожей. Зеркала на дверцах зрительно увеличивают пространство помещения, а необычные вставки внизу придают шкафу оригинальности. Шкаф легко справится с удобным хранением одежды и компактной организацией пространства. Размер: 1000×500×2200.",
+      "images": [
+        "assets/img/catalog/shkafykupe/shkafkupe_dlya_prihozhej-1.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/shkafkupe_dlya_prihozhej-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/shkaf-kupe/",
+      "slug": "shkaf-kupe",
+      "title": "Шкаф-купе",
+      "category": "shkafykupe",
+      "short": "Размер: 2100×2400×600\n Цена от 22 000 руб",
+      "price": "Цена от 22 000 руб",
+      "description": "Шкаф, который благодаря раздвижным дверцам, идеально впишется даже в самое небольшое пространство. В создании этого предмета мебели дизайнеры уделили большое внимание цветовому решению: светлый оттенок дерева и матовое стекло дверей зрительно увеличивают пространство. Стеллаж со стеклянными полками сбоку добавляет шкафу изящности и позволяет скрыть нестандартный выступ в помещении. Размер: 2100×2400×600.",
+      "images": [
+        "assets/img/catalog/shkafykupe/shkaf-kupe-1.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/shkaf-kupe-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/shkafkupe1/",
+      "slug": "shkafkupe1",
+      "title": "Встроенный шкаф-купе",
+      "category": "shkafykupe",
+      "short": "Размер: 1700×2200×400\n Цена от 24 000 руб",
+      "price": "Цена от 24 000 руб",
+      "description": "Элегантный шкаф, который подойдет как для спальни, так и для гостиной и прихожей. Удобные двери-купе позволяют поместить шкаф в небольшом помещении. Оригинальные цветные вставки, необычная форма зеркала и изящный узор на нем создают собственный стиль шкафа. Четыре больших полки на торце шкафа делают его еще более вместительным и удобным. Размер: 1700×2200×400.",
+      "images": [
+        "assets/img/catalog/shkafykupe/shkafkupe1-1.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/shkafkupe1-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/shkafkupe/",
+      "slug": "shkafkupe",
+      "title": "Шкаф-купе",
+      "category": "shkafykupe",
+      "short": "Размер: 2330×2450×650\n Цена от 26 000 руб",
+      "price": "Цена от 26 000 руб",
+      "description": "Вместительный шкаф-купе, который подойдет как для гостиной, так и для прихожей. Полностью зеркальные двери зрительно добавят пространства любому помещению, где бы ни разместили шкаф. Грамотный подбор фурнитуры обеспечивает долгую и надежную работу всех подвижных частей этого предмета мебели. Размер: 2330×2450×650.",
+      "images": [
+        "assets/img/catalog/shkafykupe/shkafkupe-1.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/shkafkupe-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/shkafkupe_rotang/",
+      "slug": "shkafkupe_rotang",
+      "title": "Встроенный шкаф-купе",
+      "category": "shkafykupe",
+      "short": "Размер: 2400×2400×600\n Цена от 22 000 руб",
+      "price": "Цена от 22 000 руб",
+      "description": "Встроенный шкаф-купе по праву считается одним из самых удобных предметов мебели в современном интерьере. Данный встроенный шкаф отличается лаконичным и оригинальным дизайном: ставка сделана на удачное сочетание контрастных бежевого и темно-коричневого цветов. Шкаф легко справится с удобным хранением одежды и компактной организацией пространства. Размер: 2400×2400×600. Наполнение дверей купе: окрашенное стекло и ротанг.",
+      "images": [
+        "assets/img/catalog/shkafykupe/shkafkupe_rotang-1.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/shkafkupe_rotang-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/_/",
+      "slug": "_",
+      "title": "Шкаф-купе",
+      "category": "shkafykupe",
+      "short": "Размер: 1800×650×2400\n Цена от 23 000 руб",
+      "price": "Цена от 23 000 руб",
+      "description": "Универсальный шкаф-купе, который подойдет как для прихожей, так и для гостиной и даже спальни. Отсутствие лишних деталей и глубокий насыщенный темно-коричневый цвет создают собственный неповторимый стиль шкафа. Зеркала на дверцах зрительно увеличивают пространство помещения. Размер: 1800×650×2400",
+      "images": [
+        "assets/img/catalog/shkafykupe/_-1.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/_-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/wardrobe-5/",
+      "slug": "wardrobe-5",
+      "title": "Шкаф-купе",
+      "category": "shkafykupe",
+      "short": "Цена от 22 000 руб",
+      "price": "Цена от 22 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/shkafykupe/wardrobe-5-1.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/wardrobe-5-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/wardrobe-4/",
+      "slug": "wardrobe-4",
+      "title": "Шкаф-купе",
+      "category": "shkafykupe",
+      "short": "Цена от 22 000 руб",
+      "price": "Цена от 22 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/shkafykupe/wardrobe-4-1.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/wardrobe-4-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/wardrobe-3/",
+      "slug": "wardrobe-3",
+      "title": "Шкаф-купе",
+      "category": "shkafykupe",
+      "short": "Цена от 22 000 руб",
+      "price": "Цена от 22 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/shkafykupe/wardrobe-3-1.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/wardrobe-3-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/wardrobe-2/",
+      "slug": "wardrobe-2",
+      "title": "Шкаф-купе",
+      "category": "shkafykupe",
+      "short": "Цена от 22 000 руб",
+      "price": "Цена от 22 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/shkafykupe/wardrobe-2-1.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/wardrobe-2-1.jpg"
+    },
+    {
+      "link": "/katalog/shkafykupe/wardrobe-1/",
+      "slug": "wardrobe-1",
+      "title": "Шкаф-купе",
+      "category": "shkafykupe",
+      "short": "Цена от 22 000 руб",
+      "price": "Цена от 22 000 руб",
+      "description": "",
+      "images": [
+        "assets/img/catalog/shkafykupe/wardrobe-1-1.jpg"
+      ],
+      "cover": "assets/img/catalog/shkafykupe/wardrobe-1-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/stol_kompyuternyj_v_klassicheskom_stile1/",
+      "slug": "stol_kompyuternyj_v_klassicheskom_stile1",
+      "title": "Стол компьютерный в классическом стиле",
+      "category": "vsya_mebel",
+      "short": "Этот компьютерный стол в классическом стиле изготовлен на заказ по эскизу клиента",
+      "price": "",
+      "description": "Компьютерный стол 1500х600х1400 изготовлен на заказ для спальни. Стиль интерьера спальни - классический. Кровать цвета красного дерева с кованными элементами, пастельный цвет стен, классические шкафы для библиотеки, двери цвета венге - в этот интерьер необходимо было добавить компьютерый стол. Пожелания клиента - системный блок, который доступен при работе сидя за компьютером, выдвижная полочка для клавиатуры и полочка, на которой можно было бы разместить фамильные часы. Наш дизайнер учел все пожелания. Под системным блоком разместили 2 ящика для хранения документов, такие же ящики расположены с другой стороны стола. Часы разместили на навесной полочке на итальянских менсолодержателях Barocco с отделкой античная бронза. Ручки боярд RS 082.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/stol_kompyuternyj_v_klassicheskom_stile1-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/stol_kompyuternyj_v_klassicheskom_stile1-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/zerkalnyi_shkaf_v_vannoy/",
+      "slug": "zerkalnyi_shkaf_v_vannoy",
+      "title": "Зеркальный шкаф в ванной",
+      "category": "vsya_mebel",
+      "short": "Зеркальный шкаф и тумба под столешницей для ванной комнаты",
+      "price": "",
+      "description": "Зеркальный шкаф и тумба под столеницей для большой ванной комнаты. Особенностью зеркального шкафа является то, что он изготовлен для ниши, которая расположена на стене не симметрично. Наши дизайнеры разработали специальную конструкцию, чтобы сделать шкаф визуально симметричным. Для открывания шкафа предусмотрен зазор между дверцами и стеной снизу. Внутри шкаф разделен на 2 части, в каждой из которых по 2 полочки. Тумба под раковиной подвесная с высокоглянцевыми фасадами Adellkreis Brilliantine, ящики - тандембоксы Antaro Blum специальной формы, чтобы сифон от мойки не мешал выдвижению ящиков",
+      "images": [
+        "assets/img/catalog/vsya_mebel/zerkalnyi_shkaf_v_vannoy-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/zerkalnyi_shkaf_v_vannoy-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/tumba_pod_televizor/",
+      "slug": "tumba_pod_televizor",
+      "title": "Тумба под телевизор",
+      "category": "vsya_mebel",
+      "short": "Тумба под телевизор 3000х500х600 белый лак",
+      "price": "",
+      "description": "Тумба под телевизор 3000х500х600 изготовлена из МДФ окрашенного в белый суперглянец. За стеклянными дверцами разместилась техника, ящики ниже служат для хранения вещей. Очень удоная и функциональная тумба для гостиной",
+      "images": [
+        "assets/img/catalog/vsya_mebel/tumba_pod_televizor-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/tumba_pod_televizor-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/_/",
+      "slug": "_",
+      "title": "Кровать односпальная для детской",
+      "category": "vsya_mebel",
+      "short": "Удобная кровать для детской комнаты, размер кровати 2000х900х800",
+      "price": "",
+      "description": "Кровать для детей от 4-х лет. Размеры кровати 2000х900х800, 1900х800х800 и другие. Удобные ящики для хранения постельных принадлежностей и игрушек. Форма кровати может быть изменена по желанию заказчика",
+      "images": [
+        "assets/img/catalog/vsya_mebel/_-1.jpg",
+        "assets/img/catalog/vsya_mebel/_-2.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/_-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/krovat_s_myagkoj_gryadushkoj_i_podmnym_mehanizmom/",
+      "slug": "krovat_s_myagkoj_gryadushkoj_i_podmnym_mehanizmom",
+      "title": "Кровать с мягкой грядушкой и подъёмным механизмом",
+      "category": "vsya_mebel",
+      "short": "",
+      "price": "",
+      "description": "",
+      "images": [
+        "assets/img/catalog/vsya_mebel/krovat_s_myagkoj_gryadushkoj_i_podmnym_mehanizmom-1.jpg",
+        "assets/img/catalog/vsya_mebel/krovat_s_myagkoj_gryadushkoj_i_podmnym_mehanizmom-2.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/krovat_s_myagkoj_gryadushkoj_i_podmnym_mehanizmom-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/krovat_dlya_detskoj/",
+      "slug": "krovat_dlya_detskoj",
+      "title": "Кровать для детской",
+      "category": "vsya_mebel",
+      "short": "",
+      "price": "",
+      "description": "",
+      "images": [
+        "assets/img/catalog/vsya_mebel/krovat_dlya_detskoj-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/krovat_dlya_detskoj-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/mebel_dlya_gostinoj/",
+      "slug": "mebel_dlya_gostinoj",
+      "title": "Мебель для гостиной",
+      "category": "vsya_mebel",
+      "short": "",
+      "price": "",
+      "description": "",
+      "images": [
+        "assets/img/catalog/vsya_mebel/mebel_dlya_gostinoj-1.jpg",
+        "assets/img/catalog/vsya_mebel/mebel_dlya_gostinoj-2.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/mebel_dlya_gostinoj-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/shkaf_dlya_spalni/",
+      "slug": "shkaf_dlya_spalni",
+      "title": "Шкаф для спальни",
+      "category": "vsya_mebel",
+      "short": "",
+      "price": "",
+      "description": "",
+      "images": [
+        "assets/img/catalog/vsya_mebel/shkaf_dlya_spalni-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/shkaf_dlya_spalni-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/krasivyj_shkaf_i_tualetnyj_stolik_dlya_spalni/",
+      "slug": "krasivyj_shkaf_i_tualetnyj_stolik_dlya_spalni",
+      "title": "Красивый шкаф и туалетный столик для спальни",
+      "category": "vsya_mebel",
+      "short": "",
+      "price": "",
+      "description": "",
+      "images": [
+        "assets/img/catalog/vsya_mebel/krasivyj_shkaf_i_tualetnyj_stolik_dlya_spalni-1.jpg",
+        "assets/img/catalog/vsya_mebel/krasivyj_shkaf_i_tualetnyj_stolik_dlya_spalni-2.jpg",
+        "assets/img/catalog/vsya_mebel/krasivyj_shkaf_i_tualetnyj_stolik_dlya_spalni-3.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/krasivyj_shkaf_i_tualetnyj_stolik_dlya_spalni-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/mebel_dlya_bolshoj_prihozhej_vybelennyj_dub_venge_i_vstavki_iz_kozhi/",
+      "slug": "mebel_dlya_bolshoj_prihozhej_vybelennyj_dub_venge_i_vstavki_iz_kozhi",
+      "title": "Мебель для большой прихожей выбеленный дуб, венге и вставки из кожи",
+      "category": "vsya_mebel",
+      "short": "",
+      "price": "",
+      "description": "",
+      "images": [
+        "assets/img/catalog/vsya_mebel/mebel_dlya_bolshoj_prihozhej_vybelennyj_dub_venge_i_vstavki_iz_kozhi-1.jpg",
+        "assets/img/catalog/vsya_mebel/mebel_dlya_bolshoj_prihozhej_vybelennyj_dub_venge_i_vstavki_iz_kozhi-2.jpg",
+        "assets/img/catalog/vsya_mebel/mebel_dlya_bolshoj_prihozhej_vybelennyj_dub_venge_i_vstavki_iz_kozhi-3.jpg",
+        "assets/img/catalog/vsya_mebel/mebel_dlya_bolshoj_prihozhej_vybelennyj_dub_venge_i_vstavki_iz_kozhi-4.jpg",
+        "assets/img/catalog/vsya_mebel/mebel_dlya_bolshoj_prihozhej_vybelennyj_dub_venge_i_vstavki_iz_kozhi-5.jpg",
+        "assets/img/catalog/vsya_mebel/mebel_dlya_bolshoj_prihozhej_vybelennyj_dub_venge_i_vstavki_iz_kozhi-6.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/mebel_dlya_bolshoj_prihozhej_vybelennyj_dub_venge_i_vstavki_iz_kozhi-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/shkaf_v_spalnyu/",
+      "slug": "shkaf_v_spalnyu",
+      "title": "Шкаф в спальню",
+      "category": "vsya_mebel",
+      "short": "",
+      "price": "",
+      "description": "",
+      "images": [
+        "assets/img/catalog/vsya_mebel/shkaf_v_spalnyu-1.jpg",
+        "assets/img/catalog/vsya_mebel/shkaf_v_spalnyu-2.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/shkaf_v_spalnyu-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/prihozhaya_v_dlinnyj_koridor/",
+      "slug": "prihozhaya_v_dlinnyj_koridor",
+      "title": "Прихожая в длинный коридор",
+      "category": "vsya_mebel",
+      "short": "",
+      "price": "",
+      "description": "",
+      "images": [
+        "assets/img/catalog/vsya_mebel/prihozhaya_v_dlinnyj_koridor-1.jpg",
+        "assets/img/catalog/vsya_mebel/prihozhaya_v_dlinnyj_koridor-2.jpg",
+        "assets/img/catalog/vsya_mebel/prihozhaya_v_dlinnyj_koridor-3.jpg",
+        "assets/img/catalog/vsya_mebel/prihozhaya_v_dlinnyj_koridor-4.jpg",
+        "assets/img/catalog/vsya_mebel/prihozhaya_v_dlinnyj_koridor-5.jpg",
+        "assets/img/catalog/vsya_mebel/prihozhaya_v_dlinnyj_koridor-6.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/prihozhaya_v_dlinnyj_koridor-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/shkaf_v_prihozhuyu_s_rotangom/",
+      "slug": "shkaf_v_prihozhuyu_s_rotangom",
+      "title": "Шкаф в прихожую с ротангом",
+      "category": "vsya_mebel",
+      "short": "",
+      "price": "",
+      "description": "",
+      "images": [
+        "assets/img/catalog/vsya_mebel/shkaf_v_prihozhuyu_s_rotangom-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/shkaf_v_prihozhuyu_s_rotangom-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/prihozhaya_venge_i_beloe_steklo/",
+      "slug": "prihozhaya_venge_i_beloe_steklo",
+      "title": "Прихожая венге и белое стекло",
+      "category": "vsya_mebel",
+      "short": "",
+      "price": "",
+      "description": "",
+      "images": [
+        "assets/img/catalog/vsya_mebel/prihozhaya_venge_i_beloe_steklo-1.jpg",
+        "assets/img/catalog/vsya_mebel/prihozhaya_venge_i_beloe_steklo-2.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/prihozhaya_venge_i_beloe_steklo-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/bolshaya_krovat_dlya_spalni/",
+      "slug": "bolshaya_krovat_dlya_spalni",
+      "title": "Большая кровать для спальни",
+      "category": "vsya_mebel",
+      "short": "",
+      "price": "",
+      "description": "",
+      "images": [
+        "assets/img/catalog/vsya_mebel/bolshaya_krovat_dlya_spalni-1.jpg",
+        "assets/img/catalog/vsya_mebel/bolshaya_krovat_dlya_spalni-2.jpg",
+        "assets/img/catalog/vsya_mebel/bolshaya_krovat_dlya_spalni-3.jpg",
+        "assets/img/catalog/vsya_mebel/bolshaya_krovat_dlya_spalni-4.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/bolshaya_krovat_dlya_spalni-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/krovat_v_vostochnom_stile/",
+      "slug": "krovat_v_vostochnom_stile",
+      "title": "Кровать в восточном стиле",
+      "category": "vsya_mebel",
+      "short": "Размер: 1600х2000",
+      "price": "",
+      "description": "Кровать в восточном стиле. Материал — венге с кожаными вставками. Простота и лаконичность в интерьере спальни в этом варианте смотрится с особым великолепием и подчеркивает вкус его владельцев. Четкие геометрические линии, максимальная функциональность и глубокий цвет отделки создают неповторимый стиль этой спальни. Размер: 1600×2000.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/krovat_v_vostochnom_stile-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/krovat_v_vostochnom_stile-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/mebel_dlya_detskoj_2h_detej/",
+      "slug": "mebel_dlya_detskoj_2h_detej",
+      "title": "Мебель для детской 2-х детей",
+      "category": "vsya_mebel",
+      "short": "",
+      "price": "",
+      "description": "Современный дизайн, продуманное устройство мебели и рациональное использование пространства важно не только для обустройства «взрослых» помещений, таких как кухня или гостиная, но и для уютных детских. Этот детский мебельный гарнитур сочетает в себе многофункциональность, вместительность и прекрасный дизайн. В комплект входят шкаф для одежды и других вещей, стол для учебы и двухярусная кровать необычной конфигурации. Есть возможность поставить нижнюю кровать отдельно. Письменный стол на 2 рабочих места у окна и большой шкаф для детских вещей и игрушек позволят играть и заниматься с комфортом.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/mebel_dlya_detskoj_2h_detej-1.jpg",
+        "assets/img/catalog/vsya_mebel/mebel_dlya_detskoj_2h_detej-2.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/mebel_dlya_detskoj_2h_detej-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/mebel_dlya_spalni1/",
+      "slug": "mebel_dlya_spalni1",
+      "title": "Мебель для спальни",
+      "category": "vsya_mebel",
+      "short": "",
+      "price": "",
+      "description": "Пространственная свобода и уравновешенный интерьер этого спального гарнитура идеально подойдет ценителям минимализма и простоты в интерьере. Плавные линии и безукоризненная отделка, а также насыщенный белый цвет создают особый, неповторимый стиль этого мебельного комплекта. Углвой шкаф-купе белого цвета идеально сочетается с кроватью и столиком.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/mebel_dlya_spalni1-1.png"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/mebel_dlya_spalni1-1.png"
+    },
+    {
+      "link": "/katalog/vsya_mebel/mebelnyj_garnitur_dlya_prihozhej1/",
+      "slug": "mebelnyj_garnitur_dlya_prihozhej1",
+      "title": "Мебельный гарнитур для прихожей",
+      "category": "vsya_mebel",
+      "short": "Шкаф-купе: 1800×400×2600\n Обувница: 700×250×1200\n Тумба с зеркалом: 700×250×1800",
+      "price": "",
+      "description": "Прекрасный мебельный гарнитур для прихожей. Стильный дизайн создается при помощи выверенности и лаконичности линий, а также гармоничного сочетания светлых и темных фактур. Смелое использование прямоугольных форм и необычный подход к оснащению гарнитура полками делает его безупречно оригинальным. Шкаф-купе: 1800×400×2600. Обувница: 700×250×1200. Тумба с зеркалом: 700×250×1800.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/mebelnyj_garnitur_dlya_prihozhej1-1.jpg",
+        "assets/img/catalog/vsya_mebel/mebelnyj_garnitur_dlya_prihozhej1-2.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/mebelnyj_garnitur_dlya_prihozhej1-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/mebel_dlya_detskoj_komnaty2/",
+      "slug": "mebel_dlya_detskoj_komnaty2",
+      "title": "Мебель для детской комнаты",
+      "category": "vsya_mebel",
+      "short": "",
+      "price": "",
+      "description": "Универсальный и очень удобный мебельный гарнитур для детей. В комплект входят шкаф для одежды и других вещей, сочетающий в себе вместительность и прекрасный дизайн, и удобная детская кровать с выдвижными ящиками для хранения постельного белья. Завершает комплект удобная прикроватная тумбочка и стеллаж для игрушек в виде домика, в которые ребенок сможет сложить книги и игрушки.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/mebel_dlya_detskoj_komnaty2-1.png"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/mebel_dlya_detskoj_komnaty2-1.png"
+    },
+    {
+      "link": "/katalog/vsya_mebel/mebel_dlya_detskoj/",
+      "slug": "mebel_dlya_detskoj",
+      "title": "Мебель для детской",
+      "category": "vsya_mebel",
+      "short": "",
+      "price": "",
+      "description": "Простой и удобный мебельный гарнитур для детской, подростковой, или юношеской спальни. Комплект выполнен из светлого дерева, что позволяет создавать дополнительное ощущение уюта. Шкаф-купе с зеркальными дверцами зрительно увеличивает пространство, а письменный стол с вместительными выдвижными ящиками добавляет всему гарнитуру утилитарности.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/mebel_dlya_detskoj-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/mebel_dlya_detskoj-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/kompyuternyj_stol2/",
+      "slug": "kompyuternyj_stol2",
+      "title": "Компьютерный стол",
+      "category": "vsya_mebel",
+      "short": "Размер: 1900×1200×1750",
+      "price": "",
+      "description": "Этот большой и вместительный компьютерный стол без сомнения универсален, и поэтому понравится как школьникам и студентам, так и просто тем, кто нуждается в удобном пространстве для работы. Стол выполнен из качественного ламината и имеет несколько отделений для книг и компьютерных комплектующих. Угловые полки придают столу оригинальности и создают дополнительное пространство. Размер: 1900×1200×1750.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/kompyuternyj_stol2-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/kompyuternyj_stol2-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/prihozhaya5/",
+      "slug": "prihozhaya5",
+      "title": "Прихожая",
+      "category": "vsya_mebel",
+      "short": "Размер: 1100×1600×2250",
+      "price": "",
+      "description": "Прихожая — визитная карточка всего дома. Если вы хотите сообщить гостям, что ваш дом — образец уюта и комфорта, то эта угловая прихожая с успехом сделает это за вас. Стильный дизайн и гармоничное сочетание фактур подчеркнут вашу индивидуальность и неповторимый вкус. Вместительные шкафы позволят удобно обустроить даже небольшую прихожую. Размер: 1100×1600×2250.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/prihozhaya5-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/prihozhaya5-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/mebelnaya_stenka_dlya_gostinoj/",
+      "slug": "mebelnaya_stenka_dlya_gostinoj",
+      "title": "Мебельная стенка для гостиной",
+      "category": "vsya_mebel",
+      "short": "Фасады с патинированием\n Размер: 3600×600×2400",
+      "price": "",
+      "description": "Мебельная стенка для гостиной, исполненная в благородном классическом стиле. Оригинальное исполнение дизайна, высокая функциональность и внимание к деталям делают этот комплект мебели универсальным. Такой мебельный гарнитур создаст в помещении особое настроение и легко и наполнит ваш дом уютом. Фасады с патинированием, Размер: 3600×600×2400.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/mebelnaya_stenka_dlya_gostinoj-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/mebelnaya_stenka_dlya_gostinoj-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/kompyuternyj_stol1/",
+      "slug": "kompyuternyj_stol1",
+      "title": "Компьютерный стол",
+      "category": "vsya_mebel",
+      "short": "Размер: 2000×900×1900",
+      "price": "",
+      "description": "Вместительный компьютерный стол идеально подойдет для школьника. Многоярусные полки позволяют максимально удобно разместить школьные принадлежности, учебники и другие вещи. Удобном пространство для учебы обеспечивается также за счет широкой столешницы и наличия тумбы с выдвижными ящиками. Размер: 2000×900×1900.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/kompyuternyj_stol1-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/kompyuternyj_stol1-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/shkaf/",
+      "slug": "shkaf",
+      "title": "Шкаф",
+      "category": "vsya_mebel",
+      "short": "Размер: 800×560×2100",
+      "price": "",
+      "description": "Небольшой, но вместительный шкаф, который подойдет для любой комнаты в вашем доме: гостиной, спальни или прихожей. Нежный оттенок шкафа придает ему изящества, а зеркальные двери добавляют утилитарности и позволяют зрительно увеличить пространство. Размер: 800×560×2100.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/shkaf-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/shkaf-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/vstroennyj_shkaf_s_uglovoj_raspashnoj_dvercej/",
+      "slug": "vstroennyj_shkaf_s_uglovoj_raspashnoj_dvercej",
+      "title": "Встроенный шкаф с угловой распашной дверцей",
+      "category": "vsya_mebel",
+      "short": "Размер: 1650×600×2400",
+      "price": "",
+      "description": "Правильно спроектированный гардеробный шкаф позволит вам создать грамотную организацию пространства и обеспечить экономию свободного места в квартире. Данный шкаф в необычном цветовом решении позволит вам рационально использовать для хранения вещей каждый его сантиметр. Прекрасная фурнитура обеспечивает комфортное использование шкафа: раздвижные двери отъезжают в сторону от легкого движения рукой. Встроенный шкаф с угловой распашной дверцей. Размер: 1650×600×2400.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/vstroennyj_shkaf_s_uglovoj_raspashnoj_dvercej-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/vstroennyj_shkaf_s_uglovoj_raspashnoj_dvercej-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/stenka-gostinnaya/",
+      "slug": "stenka-gostinnaya",
+      "title": "Стенка, гостинная",
+      "category": "vsya_mebel",
+      "short": "Размер: 2700×400×2100",
+      "price": "",
+      "description": "Простая и лаконичная мебельная стенка, которая подойдет как для зала или гостиной, так и для прихожей. Благодаря законченности линий она прекрасно впишется в любой интерьер и станет украшением вашего дома. Четкие геометрические формы и современная фурнитура подчеркивают оригинальный стиль стенки. Размер: 2700×400×2100.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/stenka-gostinnaya-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/stenka-gostinnaya-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/mebelnyj_garnitur_dlya_prihozhej/",
+      "slug": "mebelnyj_garnitur_dlya_prihozhej",
+      "title": "Мебельный гарнитур для прихожей",
+      "category": "vsya_mebel",
+      "short": "Размер: 1400×300×2100",
+      "price": "",
+      "description": "Гармоничное сочетание вместительных тумб, обувниц и вешалок в одном мебельном гарнитуре. Удобство использования обеспечивается также за счет зеркала с выдвижным ящиком, в который можно сложить необходимые в хозяйстве мелочи. Вешалка оборудована крючками и полкой, что позволит разместить верхнюю одежду, занимая при этом минимум пространства. Мебельный гарнитур подойдет как для маленьких, так и для просторных прихожих. Размер: 1400×300×2100.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/mebelnyj_garnitur_dlya_prihozhej-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/mebelnyj_garnitur_dlya_prihozhej-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/mebelnyj_garnitur_dlya_spalni/",
+      "slug": "mebelnyj_garnitur_dlya_spalni",
+      "title": "Мебельный гарнитур для спальни",
+      "category": "vsya_mebel",
+      "short": "Кровать двухспальная: 1600×200\n Шкаф-купе: 1800×650×2350\n Туалетный столик: 950×500×750",
+      "price": "",
+      "description": "Яркий и необычный мебельный комплект для спальни. Такой вариант идеально подойдет для супругов, ценящих не только комфорт, но и оригинальные решения — как в интерьере, так и в жизни. Контрастное сочетание материалов и цветов, безукоризненная отделка делают комплект совершенным. Удобный шкаф-купе позволит разместить в нем все необходимые вещи. Кровать двухспальная: 1600×200. Шкаф-купе: 1800×650×2350. Туалетный столик: 950×500×750.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/mebelnyj_garnitur_dlya_spalni-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/mebelnyj_garnitur_dlya_spalni-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/mebel_dlya_prihozhej/",
+      "slug": "mebel_dlya_prihozhej",
+      "title": "Мебель для прихожей",
+      "category": "vsya_mebel",
+      "short": "Шкаф: 3600×420×2400\n Вешалка: 900×320×1900",
+      "price": "",
+      "description": "Смелое решение для прихожей. Сложная геометрическая конструкция сочетает в себе функциональность и свежий дизайнерский подход. Оригинальное сочетание форм и цветов делает этот комплект подходящим как для маленьких, так и для просторных прихожих. В закрытых вместительных шкафах любая вещь найдет свое место, а модуль для обуви и верхней одежды удачно сочетается с остальным комплектом мебели. Шкаф: 3600×420×2400. Вешалка: 900×320×1900.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/mebel_dlya_prihozhej-1.jpg",
+        "assets/img/catalog/vsya_mebel/mebel_dlya_prihozhej-2.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/mebel_dlya_prihozhej-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/shkaf_dlya_balkona_ili_kladovoj/",
+      "slug": "shkaf_dlya_balkona_ili_kladovoj",
+      "title": "Шкаф для балкона или кладовой",
+      "category": "vsya_mebel",
+      "short": "Размер: 900×500×2400",
+      "price": "",
+      "description": "Удобный и вместительный шкаф для балкона или кладовой. С помощью него вы легко решите избавитесь от проблемы нехватки места для хранения тех или иных вещей: на его просторных полках вы сможете разместить все, что угодно. Качественная фурнитура шкафа обладает устойчивостью к высокой влажности и сменам температур. Размер: 900×500×2400.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/shkaf_dlya_balkona_ili_kladovoj-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/shkaf_dlya_balkona_ili_kladovoj-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/mebel_dlya_detskoj_komnaty1/",
+      "slug": "mebel_dlya_detskoj_komnaty1",
+      "title": "Мебель для детской комнаты",
+      "category": "vsya_mebel",
+      "short": "Размер: 2800×4000",
+      "price": "",
+      "description": "Универсальный и очень удобный мебельный гарнитур для детей. В комплект входят шкаф для одежды и других вещей, сочетающий в себе вместительность и прекрасный дизайн, и удобная детская кровать с выдвижными нижними полками для хранения постельного белья. Завершает комплект удобная прикроватная тумбочка, в которую ребенок сможет сложить книги и игрушки. Размер: 2800×4000.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/mebel_dlya_detskoj_komnaty1-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/mebel_dlya_detskoj_komnaty1-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/mebel_dlya_spalni/",
+      "slug": "mebel_dlya_spalni",
+      "title": "Мебель для спальни",
+      "category": "vsya_mebel",
+      "short": "Столик: 1000(1350)х450×750\n Стол компьютерный: 1450×800×750\n Кровать: 1870×2060×900",
+      "price": "",
+      "description": "Универсальный спальный гарнитур, совмещающий в себе кровать, женский будуар и место работы за компьютером. В этой спальне каждый найдет свое место: с одной стороны расположен компактный и удобный компьютерный стол, с другой — стол с тумбочкой и большим зеркалом. Комплект выполнен в глубоких темно-коричневых тонах и подойдет для любой, даже достаточно небольшой спальни. Столик: 1000(1350)х450×750. Стол компьютерный: 1450×800×750. Кровать: 1870×2060×900.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/mebel_dlya_spalni-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/mebel_dlya_spalni-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/prihozhaya_sovmewennaya_s_garderobnoj/",
+      "slug": "prihozhaya_sovmewennaya_s_garderobnoj",
+      "title": "Прихожая совмещенная с гардеробной",
+      "category": "vsya_mebel",
+      "short": "",
+      "price": "",
+      "description": "Прихожая совмещенная с гардеробной выполнена из ЛДСП «Бук желтый». Комплект создан с учетом маленького пространства помещения, и при этом является многофункциональным. Зеркальная дверца шкафа позволяет зрительно расширить пространство, а нижние полки имеют подсветку, которая отчасти компенсирует отсутствие окон в помещении. Для прихожих и гардеробных в однокомнатных квартирах в монолитных домах.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/prihozhaya_sovmewennaya_s_garderobnoj-1.jpg",
+        "assets/img/catalog/vsya_mebel/prihozhaya_sovmewennaya_s_garderobnoj-2.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/prihozhaya_sovmewennaya_s_garderobnoj-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/stolknizhka/",
+      "slug": "stolknizhka",
+      "title": "Стол-книжка",
+      "category": "vsya_mebel",
+      "short": "В сложенном состоянии: 350х600х750\n В разложенном состоянии: 1700х600х750",
+      "price": "",
+      "description": "Простой и удобный стол, который подойдет как для дома, так и для дачи. Главное преимущество этого стола — складная конструкция, которая позволяет использовать его как для семейных обедов, так и для больших застолий. При необходимости стол компактно складывается и начинает занимать очень мало места. Размер: 350×600×750. В разложенном состоянии: 1700×600×750.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/stolknizhka-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/stolknizhka-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/mebel_dlya_detskoj_komnaty/",
+      "slug": "mebel_dlya_detskoj_komnaty",
+      "title": "Мебель для детской комнаты",
+      "category": "vsya_mebel",
+      "short": "2800×4000",
+      "price": "",
+      "description": "Детский мебельный гарнитур сочетающий в себе многофункциональность, вместительность и прекрасный дизайн. Это настоящий мини-городок сразу для нескольких маленьких сорванцов: здесь есть место для игр, развлечений и сна. И, конечно, здесь выделено место для учебы: стенка оборудована двумя столами. В просторных шкафах есть много места для хранения книг и игрушек, а для одежды предназначен отдельно стоящий шкаф. Для комнаты 2800×4000",
+      "images": [
+        "assets/img/catalog/vsya_mebel/mebel_dlya_detskoj_komnaty-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/mebel_dlya_detskoj_komnaty-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/prihozhaya4/",
+      "slug": "prihozhaya4",
+      "title": "Прихожая",
+      "category": "vsya_mebel",
+      "short": "Размер: 2000×2400×400",
+      "price": "",
+      "description": "Уютный мебельный гарнитур, который предназначен специально для небольших прихожих. Трудно поспорить с тем, что самое главное в прихожей — удобство ее пользования. Именно поэтому данный комплект оборудован вместительными шкафами и полками. Бежевый цвет и оригинальные дверные ручки делают образ завершенным и гармоничным. Размер: 2000×2400×400",
+      "images": [
+        "assets/img/catalog/vsya_mebel/prihozhaya4-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/prihozhaya4-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/stenkagostinnaya_s_gnutymi_vitrazhami/",
+      "slug": "stenkagostinnaya_s_gnutymi_vitrazhami",
+      "title": "Стенка-гостинная с гнутыми витражами",
+      "category": "vsya_mebel",
+      "short": "Размер: 4500×2450",
+      "price": "",
+      "description": "В комнате с такой мебелью вы всегда будете ощущать комфорт и спокойствие, ведь этот гарнитур — воплощение уюта. Изящное исполнение дизайна, высокая функциональность и удачное сочетание цветов гарнитура сделают вашу квартиру неповторимой, а ваше настроение — всегда приподнятым. Размер: 4500×2450",
+      "images": [
+        "assets/img/catalog/vsya_mebel/stenkagostinnaya_s_gnutymi_vitrazhami-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/stenkagostinnaya_s_gnutymi_vitrazhami-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/mebelnaya-stenka/",
+      "slug": "mebelnaya-stenka",
+      "title": "Спальня, гостиная. Материал: зебрано, венге",
+      "category": "vsya_mebel",
+      "short": "Размер: 4500×600×2200",
+      "price": "",
+      "description": "Мебельная стенка с оригинальным дизайном, которая удачно впишется как в спальню, так и в гостиную. Универсальность гарнитура создается с помощью грамотно подобранных деталей и глубокого цвета древесного оттенка. Вместительные полки и множество отделений разной конфигурации делают комплект функциональным и удобным. Размер: 4500×600×2200.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/mebelnaya-stenka-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/mebelnaya-stenka-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/pelenalnyj_stol/",
+      "slug": "pelenalnyj_stol",
+      "title": "Пеленальный стол",
+      "category": "vsya_mebel",
+      "short": "Размер: 800×400×750(850)",
+      "price": "",
+      "description": "Пеленальный стол, который оценят все родители. Удобная раскладная конструкция делает стол компактным и удобным. Пеленальная подставка вмещает четыре выдвижных ящика для детских принадлежностей — у вас под рукой всегда будет всё необходимое. Нежно-салатовый цвет и стилизованные ручки сделают стол украшением любой детской. Размер: 800×400×750(850).",
+      "images": [
+        "assets/img/catalog/vsya_mebel/pelenalnyj_stol-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/pelenalnyj_stol-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/mebelnyj_komplekt/",
+      "slug": "mebelnyj_komplekt",
+      "title": "Мебель для гостиной, спальни",
+      "category": "vsya_mebel",
+      "short": "Шкаф: 2400×2400×600\n Столик: 1000(1400)х450×750",
+      "price": "",
+      "description": "Интересный мебельный комплект, который подойдет для вашей спальни. Вместительный шкаф-купе из ЛДСП «Дуб Паллада» с контрастными вставками из тонированного зеркала с рисунком идеально сочетается с туалетным столиком для настоящей леди. Необычная форма столика делает весь комплект еще более оригинальным. Шкаф: 2400×2400×600. Столик: 1000(1400)х450×750.",
+      "images": [
+        "assets/img/catalog/vsya_mebel/mebelnyj_komplekt-1.jpg",
+        "assets/img/catalog/vsya_mebel/mebelnyj_komplekt-2.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/mebelnyj_komplekt-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/universalnyj_komplekt_mebeli/",
+      "slug": "universalnyj_komplekt_mebeli",
+      "title": "Мебель для спальни, детская мебель",
+      "category": "vsya_mebel",
+      "short": "Стол: 1200×600×750\n Шкаф: 1800×2200×600",
+      "price": "",
+      "description": "Универсальный комплект мебели для помещения небольшого размера. Гарнитур исключает наличие лишних деталей, за счет чего обретает собственный неповторимый стиль. Лаконичные формы и контрастное сочетание цветов делают комплект подходящим как для мужской, так и для женской комнаты. Зеркальные вставки на дверцах шкафа зрительно увеличивают пространство помещения. Стол: 1200×600×750. Шкаф: 1800×2200×600. Фасады: белый акрилайн и зеркало. Корпус: ЛДСП 32 мм «Эбони индийский».",
+      "images": [
+        "assets/img/catalog/vsya_mebel/universalnyj_komplekt_mebeli-1.jpg",
+        "assets/img/catalog/vsya_mebel/universalnyj_komplekt_mebeli-2.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/universalnyj_komplekt_mebeli-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/kompyuternyj_stol/",
+      "slug": "kompyuternyj_stol",
+      "title": "Компьютерный стол",
+      "category": "vsya_mebel",
+      "short": "Размер: 950×650×1800",
+      "price": "",
+      "description": "Вместительный компьютерный стол с несколькими отделениями для книг и компьютерных комплектующих. Выдвижная панель для клавиатуры, полка для системного блока и дополнительное отделение внизу делают стол удобным и эргономичным. Стол подойдет как школьникам и студентам, так и просто тем, кто нуждается в удобном пространстве для работы за компьютером. Размер: 950×650×1800",
+      "images": [
+        "assets/img/catalog/vsya_mebel/kompyuternyj_stol-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/kompyuternyj_stol-1.jpg"
+    },
+    {
+      "link": "/katalog/vsya_mebel/komplekt_spalnya_2/",
+      "slug": "komplekt_spalnya_2",
+      "title": "Комплект «Спальня №2»",
+      "category": "vsya_mebel",
+      "short": "",
+      "price": "",
+      "description": "Шкаф-купе размер — 1200х600х2400 Кровать размер — 1800х2000х800",
+      "images": [
+        "assets/img/catalog/vsya_mebel/komplekt_spalnya_2-1.jpg"
+      ],
+      "cover": "assets/img/catalog/vsya_mebel/komplekt_spalnya_2-1.jpg"
+    },
+    {
+      "link": "/katalog/torgovoe-oborudovanie/stojka_torgovaya_1000h1100h500/",
+      "slug": "stojka_torgovaya_1000h1100h500",
+      "title": "Стойка торговая 1000х1100х500",
+      "category": "torgovoe-oborudovanie",
+      "short": "Стойка для магазина в наличии белый цвет 1000х1100х500. Под заказ 180 цветов. Срок от 3-х дней",
+      "price": "",
+      "description": "Стойка административная, или стойкка торговая в наличии белый цвет. Подходит для магазинов, салонов красоты, студий, подходит как рабочее место для оформления страховых полисов, для службы охраны. Собственное производство торговых стоек позволяет нам изготавливать на заказ любые модели стоек. Поможем в разработке проекта магазина, сделаем визуализацию для торгового центра Стоимость стойки 1000х1100х500 в белом цвете - 9600 руб",
+      "images": [
+        "assets/img/catalog/torgovoe-oborudovanie/stojka_torgovaya_1000h1100h500-1.jpg"
+      ],
+      "cover": "assets/img/catalog/torgovoe-oborudovanie/stojka_torgovaya_1000h1100h500-1.jpg"
+    },
+    {
+      "link": "/katalog/torgovoe-oborudovanie/prilavok-1/",
+      "slug": "prilavok-1",
+      "title": "Прилавок №1",
+      "category": "torgovoe-oborudovanie",
+      "short": "Размер: 900х560х850\n Материал: ЛДСП\n Стекло: 6 мм\n Цена: 3743 руб.",
+      "price": "Цена: 3743 руб.",
+      "description": "Размер: 900х560х850 Материал: ЛДСП Стекло: 6 мм Цена: 3743 руб.",
+      "images": [
+        "assets/img/catalog/torgovoe-oborudovanie/prilavok-1-1.jpg"
+      ],
+      "cover": "assets/img/catalog/torgovoe-oborudovanie/prilavok-1-1.jpg"
+    },
+    {
+      "link": "/katalog/torgovoe-oborudovanie/prilavok-2/",
+      "slug": "prilavok-2",
+      "title": "Прилавок №2",
+      "category": "torgovoe-oborudovanie",
+      "short": "Размер: 900х560х850\n Материал: ЛДСП\n Стекло: 6 мм\n Цена: 3726 руб.",
+      "price": "Цена: 3726 руб.",
+      "description": "Размер: 900х560х850 Материал: ЛДСП Стекло: 6 мм Цена: 3726 руб.",
+      "images": [
+        "assets/img/catalog/torgovoe-oborudovanie/prilavok-2-1.jpg"
+      ],
+      "cover": "assets/img/catalog/torgovoe-oborudovanie/prilavok-2-1.jpg"
+    },
+    {
+      "link": "/katalog/torgovoe-oborudovanie/prilavok-3/",
+      "slug": "prilavok-3",
+      "title": "Прилавок №3",
+      "category": "torgovoe-oborudovanie",
+      "short": "Размер: 900х560х850\n Материал: ЛДСП\n Стекло: 6 мм\n Цена: 3872 руб.",
+      "price": "Цена: 3872 руб.",
+      "description": "Размер: 900х560х850 Материал: ЛДСП Стекло: 6 мм Цена: 3872 руб.",
+      "images": [
+        "assets/img/catalog/torgovoe-oborudovanie/prilavok-3-1.jpg"
+      ],
+      "cover": "assets/img/catalog/torgovoe-oborudovanie/prilavok-3-1.jpg"
+    },
+    {
+      "link": "/katalog/torgovoe-oborudovanie/prilavok-pod-kassu/",
+      "slug": "prilavok-pod-kassu",
+      "title": "Прилавок под кассу",
+      "category": "torgovoe-oborudovanie",
+      "short": "Размер: 900х560х850\n Материал: ЛДСП\n Цена: 4067 руб.",
+      "price": "Цена: 4067 руб.",
+      "description": "Размер: 900х560х850 Материал: ЛДСП Цена: 4067 руб.",
+      "images": [
+        "assets/img/catalog/torgovoe-oborudovanie/prilavok-pod-kassu-1.jpg"
+      ],
+      "cover": "assets/img/catalog/torgovoe-oborudovanie/prilavok-pod-kassu-1.jpg"
+    },
+    {
+      "link": "/katalog/torgovoe-oborudovanie/prilavok-uglovoj/",
+      "slug": "prilavok-uglovoj",
+      "title": "Прилавок угловой",
+      "category": "torgovoe-oborudovanie",
+      "short": "Размер: 1100х560х850\n Материал: ЛДСП\n Стекло: 6 мм\n Цена: 3758 руб.",
+      "price": "Цена: 3758 руб.",
+      "description": "Размер: 1100х560х850 Материал: ЛДСП Стекло: 6 мм Цена: 3758 руб.",
+      "images": [
+        "assets/img/catalog/torgovoe-oborudovanie/prilavok-uglovoj-1.jpg"
+      ],
+      "cover": "assets/img/catalog/torgovoe-oborudovanie/prilavok-uglovoj-1.jpg"
+    },
+    {
+      "link": "/katalog/torgovoe-oborudovanie/stellazh/",
+      "slug": "stellazh",
+      "title": "Стеллаж",
+      "category": "torgovoe-oborudovanie",
+      "short": "Размер: 900х300х2100\n Материал: ЛДСП\n Цена: 2995 руб.",
+      "price": "Цена: 2995 руб.",
+      "description": "Размер: 900х300х2100 Материал: ЛДСП Цена: 2995 руб.",
+      "images": [
+        "assets/img/catalog/torgovoe-oborudovanie/stellazh-1.jpg",
+        "assets/img/catalog/torgovoe-oborudovanie/stellazh-13-s-ekonompanelyu-1.jpg",
+        "assets/img/catalog/torgovoe-oborudovanie/stellazh-14-s-ekonompanelyu-1.jpg",
+        "assets/img/catalog/torgovoe-oborudovanie/stellazh-15-s-ekonompanelyu-1.jpg",
+        "assets/img/catalog/torgovoe-oborudovanie/stellazh-s-naklonnymi-polkami-1.jpg"
+      ],
+      "cover": "assets/img/catalog/torgovoe-oborudovanie/stellazh-1.jpg"
+    },
+    {
+      "link": "/katalog/torgovoe-oborudovanie/stellazh-s-naklonnymi-polkami/",
+      "slug": "stellazh-s-naklonnymi-polkami",
+      "title": "Стеллаж с наклонными полками",
+      "category": "torgovoe-oborudovanie",
+      "short": "Размер: 900х300х2100\n Материал: ЛДСП\n Цена: 3143 руб.",
+      "price": "Цена: 3143 руб.",
+      "description": "Размер: 900х300х2100 Материал: ЛДСП Цена: 3143 руб.",
+      "images": [
+        "assets/img/catalog/torgovoe-oborudovanie/stellazh-s-naklonnymi-polkami-1.jpg"
+      ],
+      "cover": "assets/img/catalog/torgovoe-oborudovanie/stellazh-s-naklonnymi-polkami-1.jpg"
+    },
+    {
+      "link": "/katalog/torgovoe-oborudovanie/vitrina-1/",
+      "slug": "vitrina-1",
+      "title": "Витрина №1",
+      "category": "torgovoe-oborudovanie",
+      "short": "Размер: 900х420х2100\n Материал: ЛДСП\n Стекло: 5 мм\n Цена: 5367 руб.",
+      "price": "Цена: 5367 руб.",
+      "description": "Размер: 900х420х2100 Материал: ЛДСП Стекло: 5 мм Цена: 5367 руб.",
+      "images": [
+        "assets/img/catalog/torgovoe-oborudovanie/vitrina-1-1.jpg"
+      ],
+      "cover": "assets/img/catalog/torgovoe-oborudovanie/vitrina-1-1.jpg"
+    },
+    {
+      "link": "/katalog/torgovoe-oborudovanie/vitrina-2/",
+      "slug": "vitrina-2",
+      "title": "Витрина №2",
+      "category": "torgovoe-oborudovanie",
+      "short": "Размер: 900х420х2100\n Материал: ЛДСП\n Стекло: 5 мм\n Цена: 5876 руб.",
+      "price": "Цена: 5876 руб.",
+      "description": "Размер: 900х420х2100 Материал: ЛДСП Стекло: 5 мм Цена: 5876 руб.",
+      "images": [
+        "assets/img/catalog/torgovoe-oborudovanie/vitrina-2-1.jpg"
+      ],
+      "cover": "assets/img/catalog/torgovoe-oborudovanie/vitrina-2-1.jpg"
+    },
+    {
+      "link": "/katalog/torgovoe-oborudovanie/vitrina-3/",
+      "slug": "vitrina-3",
+      "title": "Витрина №3",
+      "category": "torgovoe-oborudovanie",
+      "short": "Размер: 700х320х2100\n Материал: ЛДСП\n Стекло: 5 мм\n Цена: 5162 руб.",
+      "price": "Цена: 5162 руб.",
+      "description": "Размер: 700х320х2100 Материал: ЛДСП Стекло: 5 мм Цена: 5162 руб.",
+      "images": [
+        "assets/img/catalog/torgovoe-oborudovanie/vitrina-3-1.jpg"
+      ],
+      "cover": "assets/img/catalog/torgovoe-oborudovanie/vitrina-3-1.jpg"
+    },
+    {
+      "link": "/katalog/torgovoe-oborudovanie/stellazh-13-s-ekonompanelyu/",
+      "slug": "stellazh-13-s-ekonompanelyu",
+      "title": "Стеллаж №13 с экономпанелью",
+      "category": "torgovoe-oborudovanie",
+      "short": "Размер: 900х420х2100\n Цена: 4657 руб.",
+      "price": "Цена: 4657 руб.",
+      "description": "Размер: 900х420х2100 Цена: 4657 руб.",
+      "images": [
+        "assets/img/catalog/torgovoe-oborudovanie/stellazh-13-s-ekonompanelyu-1.jpg"
+      ],
+      "cover": "assets/img/catalog/torgovoe-oborudovanie/stellazh-13-s-ekonompanelyu-1.jpg"
+    },
+    {
+      "link": "/katalog/torgovoe-oborudovanie/stellazh-14-s-ekonompanelyu/",
+      "slug": "stellazh-14-s-ekonompanelyu",
+      "title": "Стеллаж №14 с экономпанелью",
+      "category": "torgovoe-oborudovanie",
+      "short": "Размер: 900х420х2100\n Цена: 4936 руб.",
+      "price": "Цена: 4936 руб.",
+      "description": "Размер: 900х420х2100 Цена: 4936 руб.",
+      "images": [
+        "assets/img/catalog/torgovoe-oborudovanie/stellazh-14-s-ekonompanelyu-1.jpg"
+      ],
+      "cover": "assets/img/catalog/torgovoe-oborudovanie/stellazh-14-s-ekonompanelyu-1.jpg"
+    },
+    {
+      "link": "/katalog/torgovoe-oborudovanie/stellazh-15-s-ekonompanelyu/",
+      "slug": "stellazh-15-s-ekonompanelyu",
+      "title": "Стеллаж №15 с экономпанелью",
+      "category": "torgovoe-oborudovanie",
+      "short": "Размер: 1000х700х1150\n Цена: 3564 руб.",
+      "price": "Цена: 3564 руб.",
+      "description": "Размер: 1000х700х1150 Цена: 3564 руб.",
+      "images": [
+        "assets/img/catalog/torgovoe-oborudovanie/stellazh-15-s-ekonompanelyu-1.jpg"
+      ],
+      "cover": "assets/img/catalog/torgovoe-oborudovanie/stellazh-15-s-ekonompanelyu-1.jpg"
+    },
+    {
+      "link": "/katalog/torgovoe-oborudovanie/stojka-pryamaya/",
+      "slug": "stojka-pryamaya",
+      "title": "Стойка прямая",
+      "category": "torgovoe-oborudovanie",
+      "short": "Размер: 1000х700х1150\n Цена: 3564 руб.",
+      "price": "Цена: 3564 руб.",
+      "description": "Размер: 1000х700х1150 Цена: 3564 руб.",
+      "images": [
+        "assets/img/catalog/torgovoe-oborudovanie/stojka-pryamaya-1.jpg"
+      ],
+      "cover": "assets/img/catalog/torgovoe-oborudovanie/stojka-pryamaya-1.jpg"
+    },
+    {
+      "link": "/katalog/torgovoe-oborudovanie/stojka-uglovaya/",
+      "slug": "stojka-uglovaya",
+      "title": "Стойка угловая",
+      "category": "torgovoe-oborudovanie",
+      "short": "Размер: 800х800х1150\n Цена: 6298 руб.",
+      "price": "Цена: 6298 руб.",
+      "description": "Размер: 800х800х1150 Цена: 6298 руб.",
+      "images": [
+        "assets/img/catalog/torgovoe-oborudovanie/stojka-uglovaya-1.jpg"
+      ],
+      "cover": "assets/img/catalog/torgovoe-oborudovanie/stojka-uglovaya-1.jpg"
+    },
+    {
+      "link": "/katalog/torgovoe-oborudovanie/stojka-kombinirovannaya/",
+      "slug": "stojka-kombinirovannaya",
+      "title": "Стойка комбинированная",
+      "category": "torgovoe-oborudovanie",
+      "short": "Размер: 1800х1100х1150\n Цена: 9992 руб.",
+      "price": "Цена: 9992 руб.",
+      "description": "Размер: 1800х1100х1150 Цена: 9992 руб.",
+      "images": [
+        "assets/img/catalog/torgovoe-oborudovanie/stojka-kombinirovannaya-1.jpg"
+      ],
+      "cover": "assets/img/catalog/torgovoe-oborudovanie/stojka-kombinirovannaya-1.jpg"
+    }
+  ],
+  "reviews": [
+    {
+      "link": "/review/v1/",
+      "slug": "v1",
+      "title": "Шкаф-купе для холла",
+      "short": "В моем холле этот шкаф-купе просто растворился. Он очень вместительный, поместились и чемоданы и гладильная доска, за счет зеркал не скрадывается место, а на закругленных полочках дети ставят свои поделки. Зеркала делают коридор очень...",
+      "text": "В моем холле этот шкаф-купе просто растворился. Он очень вместительный, поместились и чемоданы и гладильная доска, за счет зеркал не скрадывается место, а на закругленных полочках дети ставят свои поделки. Зеркала делают коридор очень светлым. С обратной стороны зеркало проклеено защитной пленкой. Механизм открывания надежный - дети много раз попадали мячом, или толкали дверь — все стоит на месте. Сборщик Роман объяснил мне, что дверь сама никогда не выпадет. Спасибо большое Роману за быстрое исполнение заказа! Майя Я.",
+      "images": [
+        "assets/img/reviews/v1-2.jpg"
+      ],
+      "cover": "assets/img/reviews/v1-2.jpg"
+    },
+    {
+      "link": "/review/v/",
+      "slug": "v",
+      "title": "Мебель для комнаты девушки",
+      "short": "Шкаф-купе, стол и кровать я заказывала в комнату своей дочки. Мы с ней очень долго выбирали мебель из готовых комплектов, но нас все время что-нибудь не страивало — то модель, то цена, то качество изготовления. Решили сделать мебель на ...",
+      "text": "Шкаф-купе вместе с кроватью и письменным столом я заказывала в комнату своей дочки. Мы с ней очень долго выбирали мебель из готовых комплектов, но нас все время что-нибудь не страивало — то модель, то цена, то качество изготовления. Решили сделать мебель на заказ. После замера дизайнер Елена подобрала нам материалы и подготовила проект мебели. Мы подъехали в офис, где смогли ознакомиться с проектом, уточнили все размеры, вплоть до расстояний между полочками, выбрали материалы из предложенных образцов и заключили договор. Через месяц нам установили всю мебель. Шкаф просто замечательный! Отдельное спасибо ребятам за то, что помогли перенести и переделать шкаф в другой комнате, который мы заказывали раньше и не у них. Будем заказывать еще мебель для сына. Елена М. Спасибо большое за отзыв! С удовольствием сделаем мебель и для комнаты сына. Роман Лачугин",
+      "images": [
+        "assets/img/reviews/v-1.jpg"
+      ],
+      "cover": "assets/img/reviews/v-1.jpg"
+    },
+    {
+      "link": "/review/review_item/",
+      "slug": "review_item",
+      "title": "Шкаф купе для гостинной",
+      "short": "Все, что Вы делаете, нам очень нравится! Вот такой шкаф получился! С ним наша гостиная стала еще функциональней. Зеркальные двери визуально сохранили пространство в гостиной. Большой шкаф — 2 метра — незаметно уместился в простенке ме...",
+      "text": "Все, что Вы делаете, нам очень нравится! Такой шикарный шкаф получился! С ним наша гостиная стала еще функциональней. Зеркальные двери визуально сохранили пространство в гостиной. Большой шкаф — 2 метра — незаметно уместился в простенке между дверями. Я очень довольна. Теперь хочу кухню. Ольга И.",
+      "images": [
+        "assets/img/reviews/review_item-1.jpg"
+      ],
+      "cover": "assets/img/reviews/review_item-1.jpg"
+    },
+    {
+      "link": "/review/v2/",
+      "slug": "v2",
+      "title": "Стенка для гостиной",
+      "short": "Эту стенку я заказывала в квартиру, которую сдавала. Мне нужно было, чтобы мебель была красивой и недорогой. Очень понравилось сочетание материалов, которые подобрала дизайнер Галина. Стенка стоит уже 3 года, нареканий...",
+      "text": "Эту стенку я заказывала в квартиру, которую сдавала. Мне нужно было, чтобы мебель была красивой и недорогой. Очень понравилось сочетание материалов, которые подобрала дизайнер Галина. Стенка стоит уже 3 года, нареканий никаких не вызывает. Квартира с ней всегда сдается быстро. Олеся Ф.",
+      "images": [
+        "assets/img/reviews/v2-2.jpg"
+      ],
+      "cover": "assets/img/reviews/v2-2.jpg"
+    },
+    {
+      "link": "/review/v3/",
+      "slug": "v3",
+      "title": "Шкаф-купе для прихожей",
+      "short": "Прихожая у нас узкая и длинная. Нужен был нестандартный шкаф. Цены в торговых центрах зашкаливали, качество кустарных мебельщиков не устраивало. Тогда мы обратились к Елене. Вместе с ...",
+      "text": "Прихожая у нас узкая и длинная. Нужен был нестандартный шкаф. Цены в торговых центрах зашкаливали, качество кустарных мебельщиков не устраивало. Тогда мы обратились к Елене. Вместе с конструктором Светланой они спроектировали этот шкаф и еще детскую. Снаружи он не смотрится таким вместительным. У нас там хранится одежда зимняя, демисезонная, и еще хватает места для санок и коньков! Мы очень довольны! Оксана Г.",
+      "images": [
+        "assets/img/reviews/v3-1.jpg"
+      ],
+      "cover": "assets/img/reviews/v3-1.jpg"
+    },
+    {
+      "link": "/review/v4/",
+      "slug": "v4",
+      "title": "Мебель для спальни",
+      "short": "Спасибо за мебель! Мне очень нравится! Отдельное спасибо за лилии на фасаде, которые совпадают с рисунком обоев! Несмотря на то, что это шкаф-купе, он смотрится очень классическим и хорошо вписывается в мой интерьер...",
+      "text": "Спасибо за мебель для спальни! Мне очень нравится! Отдельное спасибо за лилии на фасаде, которые совпадают с рисунком обоев! Секция с письменным столом очень удобна и выглядит интересно. Несмотря на то, что это шкаф-купе, он смотрится очень классическим и хорошо вписывается в мой интерьер. Елена З",
+      "images": [
+        "assets/img/reviews/v4-2.jpg"
+      ],
+      "cover": "assets/img/reviews/v4-2.jpg"
+    },
+    {
+      "link": "/review/v5/",
+      "slug": "v5",
+      "title": "Мебель для прихожей",
+      "short": "Мебель для прихожей я заказывала в 2008г. Прошло уже 9 лет, а мебель как новая. Смотрится современно и интересно. Все кромки на месте и вся фурнитура работает. Большое спасибо за то, что согласились сделать мебель по моему проекту и за то, ...",
+      "text": "Мебель для прихожей я заказывала в 2008г. Прошло уже 9 лет, а мебель как новая. Смотрится современно и интересно. Все кромки на месте и вся фурнитура работает. Большое спасибо за то, что согласились сделать мебель по моему проекту и за то, что спустя некоторое время у Вас можно доделать полочки и ящички к уже существующей мебели. Олеся Ф.",
+      "images": [
+        "assets/img/reviews/v5-1.jpg"
+      ],
+      "cover": "assets/img/reviews/v5-1.jpg"
+    },
+    {
+      "link": "/review/v6/",
+      "slug": "v6",
+      "title": "Встроенный шкаф-купе",
+      "short": "Большое спасибо за шкаф-купе! Там столько ящичков и полочек, что все мои вещи нашли свои места. Мне удобно то, что есть «Мужское» и «женское» отделение. Мне нравится, что среднее отделение содержит максимальное количество ящиков, и ...",
+      "text": "Большое спасибо за шкаф-купе! Там столько ящичков и полочек, что все мои вещи нашли свои места. Мне удобно то, что есть «Мужское» и «женское» отделение. Мне нравится, что среднее отделение содержит максимальное количество ящиков, и полочек. Там поместилось постельное белье, чемоданы и даже книги. Акрилайн на дверях и кожаная вставка смотрятся просто волшебно, жаль, что фотография этого не передает. Очень довольна тем, что прислушалась к совету Елены и заказала механизм купе Raumplus. Двери катаются легко и бесшумно. Людмила и Руслан Л.",
+      "images": [],
+      "cover": ""
+    },
+    {
+      "link": "/review/v7/",
+      "slug": "v7",
+      "title": "Угловой шкаф в детскую",
+      "short": "Очень хороший получился шкаф в детскую комнату. Из-за нестандартного угла мы не смогли подобрать готовую мебель и пришлось делать шкаф на заказ. Дизайнер Елена на замере сделала шаблон угла, чтобы шкаф максимально прилегал к стене...",
+      "text": "Очень хороший получился шкаф в детскую комнату. Из-за нестандартного угла мы не смогли подобрать готовую мебель и пришлось делать шкаф на заказ. Дизайнер Елена на замере сделала шаблон угла, чтобы шкаф максимально прилегал к стене. Очень нравится то, что благодаря карнизу и фасадам мебель получилась в классическом стиле. Большое спасибо! Елена А",
+      "images": [],
+      "cover": ""
+    },
+    {
+      "link": "/review/v8/",
+      "slug": "v8",
+      "title": "Мебель для спальни",
+      "short": "Спальню мы заказывали в 2011году по совету родственников. Шкаф-купе с зеркалами и кожаными вставками, кровать с изголовьем и кожаной вставкой, комод, тумба и туалетный столик. Все по нашим размерам. Получилось очень удобно. Спасибо, ...",
+      "text": "Спальню мы заказывали в 2011году по совету родственников. Шкаф-купе с зеркалами и кожаными вставками, кровать с изголовьем и кожаной вставкой, комод, тумба и туалетный столик. Все по нашим размерам. Получилось очень удобно. Спасибо, мы очень довольны. Александр Х.",
+      "images": [],
+      "cover": ""
+    },
+    {
+      "link": "/review/v9/",
+      "slug": "v9",
+      "title": "Стол компьютерный в классическом стиле",
+      "short": "Большое спасибо за компьютерный стол. Получилось все так, как мы и хотели. То, что нужно...",
+      "text": "Большое спасибо за компьютерный стол. Получилос все так, как мы и хотели. То, что нужно. Стол по цвету хорошо подошел к нашей кровати. Вместительные ящики компьютерного стола на шариковых направляющих очень удобны. Системный блок расположен так, что легко доступен, не нужно отодвигаться от стола и нагинаться. Наши фамильные часы удобно расположились на навесной полочке на бронзовых менсолодержателях. Будем обращаться еще Ольга и Владимир П.",
+      "images": [
+        "assets/img/reviews/v9-1.jpg"
+      ],
+      "cover": "assets/img/reviews/v9-1.jpg"
+    }
+  ],
+  "materials": [
+    {
+      "slug": "vip_stoleshnicy",
+      "name": "Столешницы Ligron",
+      "cover": "assets/img/materials/vip_stoleshnicy/001.jpg",
+      "items": [
+        {
+          "name": "Яблоня доска",
+          "image": "assets/img/materials/vip_stoleshnicy/001.jpg"
+        },
+        {
+          "name": "Морская соль",
+          "image": "assets/img/materials/vip_stoleshnicy/002.jpg"
+        },
+        {
+          "name": "Вишня",
+          "image": "assets/img/materials/vip_stoleshnicy/003.jpg"
+        },
+        {
+          "name": "Мореный дуб-доска",
+          "image": "assets/img/materials/vip_stoleshnicy/004.jpg"
+        },
+        {
+          "name": "Вишня Италия",
+          "image": "assets/img/materials/vip_stoleshnicy/005.jpg"
+        },
+        {
+          "name": "Олива доска",
+          "image": "assets/img/materials/vip_stoleshnicy/006.jpg"
+        },
+        {
+          "name": "Тераццо лунный",
+          "image": "assets/img/materials/vip_stoleshnicy/007.jpg"
+        },
+        {
+          "name": "Тераццо амбра",
+          "image": "assets/img/materials/vip_stoleshnicy/008.jpg"
+        },
+        {
+          "name": "Венера",
+          "image": "assets/img/materials/vip_stoleshnicy/009.jpg"
+        },
+        {
+          "name": "Опера фантастико",
+          "image": "assets/img/materials/vip_stoleshnicy/010.jpg"
+        },
+        {
+          "name": "Итальянский орех",
+          "image": "assets/img/materials/vip_stoleshnicy/011.jpg"
+        },
+        {
+          "name": "Бежевая фантазия",
+          "image": "assets/img/materials/vip_stoleshnicy/012.jpg"
+        },
+        {
+          "name": "Бильбао Коричневый",
+          "image": "assets/img/materials/vip_stoleshnicy/013.jpg"
+        },
+        {
+          "name": "Плитка терракота",
+          "image": "assets/img/materials/vip_stoleshnicy/014.jpg"
+        },
+        {
+          "name": "Лосось роза",
+          "image": "assets/img/materials/vip_stoleshnicy/015.jpg"
+        },
+        {
+          "name": "Бежевый туф",
+          "image": "assets/img/materials/vip_stoleshnicy/016.jpg"
+        },
+        {
+          "name": "Лосось",
+          "image": "assets/img/materials/vip_stoleshnicy/017.jpg"
+        },
+        {
+          "name": "Черный гранит",
+          "image": "assets/img/materials/vip_stoleshnicy/018.jpg"
+        },
+        {
+          "name": "Сахара арабика",
+          "image": "assets/img/materials/vip_stoleshnicy/019.jpg"
+        },
+        {
+          "name": "Малахит",
+          "image": "assets/img/materials/vip_stoleshnicy/020.jpg"
+        },
+        {
+          "name": "Мириада серая",
+          "image": "assets/img/materials/vip_stoleshnicy/021.jpg"
+        },
+        {
+          "name": "Мириада белая",
+          "image": "assets/img/materials/vip_stoleshnicy/022.jpg"
+        },
+        {
+          "name": "Мозайка",
+          "image": "assets/img/materials/vip_stoleshnicy/023.jpg"
+        },
+        {
+          "name": "Мрамор Боттичино",
+          "image": "assets/img/materials/vip_stoleshnicy/024.jpg"
+        },
+        {
+          "name": "Оникс песко",
+          "image": "assets/img/materials/vip_stoleshnicy/025.jpg"
+        },
+        {
+          "name": "Мрамор терракота",
+          "image": "assets/img/materials/vip_stoleshnicy/026.jpg"
+        },
+        {
+          "name": "Ольха доска",
+          "image": "assets/img/materials/vip_stoleshnicy/027.jpg"
+        },
+        {
+          "name": "Флэриана",
+          "image": "assets/img/materials/vip_stoleshnicy/028.jpg"
+        },
+        {
+          "name": "Базальт",
+          "image": "assets/img/materials/vip_stoleshnicy/029.jpg"
+        },
+        {
+          "name": "Венге",
+          "image": "assets/img/materials/vip_stoleshnicy/030.jpg"
+        },
+        {
+          "name": "Альгамбра",
+          "image": "assets/img/materials/vip_stoleshnicy/031.jpg"
+        },
+        {
+          "name": "Италико",
+          "image": "assets/img/materials/vip_stoleshnicy/032.jpg"
+        },
+        {
+          "name": "Монео",
+          "image": "assets/img/materials/vip_stoleshnicy/033.jpg"
+        },
+        {
+          "name": "Вайт Кашмир",
+          "image": "assets/img/materials/vip_stoleshnicy/034.jpg"
+        },
+        {
+          "name": "Лабрадор Скуро",
+          "image": "assets/img/materials/vip_stoleshnicy/035.jpg"
+        },
+        {
+          "name": "Травертин",
+          "image": "assets/img/materials/vip_stoleshnicy/036.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "akrilajn",
+      "name": "Акрилайн",
+      "cover": "assets/img/materials/akrilajn/001.jpg",
+      "items": [
+        {
+          "name": "Золотой металлик",
+          "image": "assets/img/materials/akrilajn/001.jpg"
+        },
+        {
+          "name": "Красный, глянец",
+          "image": "assets/img/materials/akrilajn/002.jpg"
+        },
+        {
+          "name": "Бордовый, глянец",
+          "image": "assets/img/materials/akrilajn/003.jpg"
+        },
+        {
+          "name": "Терракотовый, глянец",
+          "image": "assets/img/materials/akrilajn/004.jpg"
+        },
+        {
+          "name": "Синий, глянец",
+          "image": "assets/img/materials/akrilajn/005.jpg"
+        },
+        {
+          "name": "Violett, глянец",
+          "image": "assets/img/materials/akrilajn/006.jpg"
+        },
+        {
+          "name": "Оливковое дерево, глянец",
+          "image": "assets/img/materials/akrilajn/007.jpg"
+        },
+        {
+          "name": "Зеленый, глянец",
+          "image": "assets/img/materials/akrilajn/008.jpg"
+        },
+        {
+          "name": "Чёрный металлик",
+          "image": "assets/img/materials/akrilajn/009.jpg"
+        },
+        {
+          "name": "Оранжевый, глянец",
+          "image": "assets/img/materials/akrilajn/010.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "mdf_fasady_v_plenke_v_plastike_v_mdf_ramke",
+      "name": "МДФ фасады в пленке, в пластике, в МДФ рамке",
+      "cover": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/001.jpg",
+      "items": [
+        {
+          "name": "Гладкий — Ветка сакуры",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/001.jpg"
+        },
+        {
+          "name": "Гладкий — Шведская слива",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/002.jpg"
+        },
+        {
+          "name": "Гнутый фасад МДФ Ажур",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/003.jpg"
+        },
+        {
+          "name": "Гнутый фасад МДФ витрина Рондо",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/004.jpg"
+        },
+        {
+          "name": "Гнутый фасад МДФ гладкий",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/005.jpg"
+        },
+        {
+          "name": "Гнутый фасад МДФ Триумф",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/006.jpg"
+        },
+        {
+          "name": "Грация — Слива темная тисненая 269т",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/007.jpg"
+        },
+        {
+          "name": "Египет — Алюминий тисненый 58т",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/008.jpg"
+        },
+        {
+          "name": "Каприз — Красный глянец 28003",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/009.jpg"
+        },
+        {
+          "name": "Каприз — Яблоня светлая 52т",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/010.jpg"
+        },
+        {
+          "name": "Квадрат — Ольха паркетная тисненая 236-5т",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/011.jpg"
+        },
+        {
+          "name": "Луна — Оранж глянец 1495g",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/012.jpg"
+        },
+        {
+          "name": "Рамочные фасады в МДФ профиле с разными вставками",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/014.jpg"
+        },
+        {
+          "name": "Рамочные фасады в МДФ профиле",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/015.jpg"
+        },
+        {
+          "name": "Рамочный фасад в МДФ профиле вставка раттанг",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/016.jpg"
+        },
+        {
+          "name": "Рамочный фасад в МДФ профиле дуб млечный",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/017.jpg"
+        },
+        {
+          "name": "Рамочный фасад в МДФ профиле ольха патина- ромб",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/018.jpg"
+        },
+        {
+          "name": "Ривьера — Орех Милано светлый 123-18g",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/019.jpg"
+        },
+        {
+          "name": "Сборные МДФ фасады",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/020.jpg"
+        },
+        {
+          "name": "Сицилия — Белое дерево 3т",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/021.jpg"
+        },
+        {
+          "name": "Сицилия — Ольха натуральная 29",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/022.jpg"
+        },
+        {
+          "name": "Спарта — Орех светлый D722 c патиной 2",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/023.jpg"
+        },
+        {
+          "name": "Спарта — Орех светлый D722 c патиной",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/024.jpg"
+        },
+        {
+          "name": "Спарта — Орех тисненый 59т",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/025.jpg"
+        },
+        {
+          "name": "Спарта с патиной",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/026.jpg"
+        },
+        {
+          "name": "Техно — Синий металлизированный перламутр 047gp",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/027.jpg"
+        },
+        {
+          "name": "Фасады пластик в алюминиевой рамке",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/028.jpg"
+        },
+        {
+          "name": "Элегант — Клен Бостон 0705-FA",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/029.jpg"
+        },
+        {
+          "name": "Этюд — Штрокс шоколадный 258-1р",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/030.jpg"
+        },
+        {
+          "name": "Юлия двойная — Тиковое дерево 246-3т",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/031.jpg"
+        },
+        {
+          "name": "Атлант — Небесно-голубой",
+          "image": "assets/img/materials/mdf_fasady_v_plenke_v_plastike_v_mdf_ramke/031.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "plastiki_arpa",
+      "name": "Пластики Арпа",
+      "cover": "assets/img/materials/plastiki_arpa/001.jpg",
+      "items": [
+        {
+          "name": "Avorio",
+          "image": "assets/img/materials/plastiki_arpa/001.jpg"
+        },
+        {
+          "name": "Rosso Devil",
+          "image": "assets/img/materials/plastiki_arpa/002.jpg"
+        },
+        {
+          "name": "Giallo Mais",
+          "image": "assets/img/materials/plastiki_arpa/003.jpg"
+        },
+        {
+          "name": "Verde Golf",
+          "image": "assets/img/materials/plastiki_arpa/004.jpg"
+        },
+        {
+          "name": "Rosso Oriente",
+          "image": "assets/img/materials/plastiki_arpa/005.jpg"
+        },
+        {
+          "name": "Blu Faenza",
+          "image": "assets/img/materials/plastiki_arpa/006.jpg"
+        },
+        {
+          "name": "Giallo Murano",
+          "image": "assets/img/materials/plastiki_arpa/007.jpg"
+        },
+        {
+          "name": "Verde Acido",
+          "image": "assets/img/materials/plastiki_arpa/008.jpg"
+        },
+        {
+          "name": "Arancio",
+          "image": "assets/img/materials/plastiki_arpa/009.jpg"
+        },
+        {
+          "name": "Madreperla",
+          "image": "assets/img/materials/plastiki_arpa/010.jpg"
+        },
+        {
+          "name": "Gemma Bronzato",
+          "image": "assets/img/materials/plastiki_arpa/011.jpg"
+        },
+        {
+          "name": "Samos Bianco",
+          "image": "assets/img/materials/plastiki_arpa/012.jpg"
+        },
+        {
+          "name": "Verlaine",
+          "image": "assets/img/materials/plastiki_arpa/013.jpg"
+        },
+        {
+          "name": "Mediterraneo Genziana",
+          "image": "assets/img/materials/plastiki_arpa/014.jpg"
+        },
+        {
+          "name": "Gold",
+          "image": "assets/img/materials/plastiki_arpa/015.jpg"
+        },
+        {
+          "name": "Rovere Calcinato Beige",
+          "image": "assets/img/materials/plastiki_arpa/016.jpg"
+        },
+        {
+          "name": "Zebrato Zenzero",
+          "image": "assets/img/materials/plastiki_arpa/017.jpg"
+        },
+        {
+          "name": "Rovere Royal Moka",
+          "image": "assets/img/materials/plastiki_arpa/018.jpg"
+        },
+        {
+          "name": "Alumagic",
+          "image": "assets/img/materials/plastiki_arpa/019.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "rotang",
+      "name": "Ротанг",
+      "cover": "assets/img/materials/rotang/001.jpg",
+      "items": [
+        {
+          "name": "Береза",
+          "image": "assets/img/materials/rotang/001.jpg"
+        },
+        {
+          "name": "Бронзовый жемчуг",
+          "image": "assets/img/materials/rotang/002.jpg"
+        },
+        {
+          "name": "Бук розовый",
+          "image": "assets/img/materials/rotang/003.jpg"
+        },
+        {
+          "name": "Бук коричневый",
+          "image": "assets/img/materials/rotang/004.jpg"
+        },
+        {
+          "name": "Бук светлый",
+          "image": "assets/img/materials/rotang/005.jpg"
+        },
+        {
+          "name": "Венге",
+          "image": "assets/img/materials/rotang/006.jpg"
+        },
+        {
+          "name": "Вишня",
+          "image": "assets/img/materials/rotang/007.jpg"
+        },
+        {
+          "name": "Графит",
+          "image": "assets/img/materials/rotang/008.jpg"
+        },
+        {
+          "name": "Груша",
+          "image": "assets/img/materials/rotang/009.jpg"
+        },
+        {
+          "name": "Дуб оливковый",
+          "image": "assets/img/materials/rotang/010.jpg"
+        },
+        {
+          "name": "Жемчуг",
+          "image": "assets/img/materials/rotang/011.jpg"
+        },
+        {
+          "name": "Клён белый перламутр",
+          "image": "assets/img/materials/rotang/012.jpg"
+        },
+        {
+          "name": "Клён белый",
+          "image": "assets/img/materials/rotang/013.jpg"
+        },
+        {
+          "name": "Клён Ванкувер",
+          "image": "assets/img/materials/rotang/014.jpg"
+        },
+        {
+          "name": "Клён пепельный",
+          "image": "assets/img/materials/rotang/015.jpg"
+        },
+        {
+          "name": "Красное дерево",
+          "image": "assets/img/materials/rotang/016.jpg"
+        },
+        {
+          "name": "Лазурит",
+          "image": "assets/img/materials/rotang/017.jpg"
+        },
+        {
+          "name": "Олива",
+          "image": "assets/img/materials/rotang/018.jpg"
+        },
+        {
+          "name": "Орех",
+          "image": "assets/img/materials/rotang/019.jpg"
+        },
+        {
+          "name": "Персик",
+          "image": "assets/img/materials/rotang/020.jpg"
+        },
+        {
+          "name": "Рябина",
+          "image": "assets/img/materials/rotang/021.jpg"
+        },
+        {
+          "name": "Трава",
+          "image": "assets/img/materials/rotang/022.jpg"
+        },
+        {
+          "name": "Чёрный жемчуг",
+          "image": "assets/img/materials/rotang/023.jpg"
+        },
+        {
+          "name": "Эбеновое дерево",
+          "image": "assets/img/materials/rotang/024.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "stoleshnicy",
+      "name": "Столешницы",
+      "cover": "assets/img/materials/stoleshnicy/001.jpg",
+      "items": [
+        {
+          "name": "E-1 Малахит",
+          "image": "assets/img/materials/stoleshnicy/001.jpg"
+        },
+        {
+          "name": "S Модена",
+          "image": "assets/img/materials/stoleshnicy/002.jpg"
+        },
+        {
+          "name": "S Камешки",
+          "image": "assets/img/materials/stoleshnicy/003.jpg"
+        },
+        {
+          "name": "S Оникс классический бежевый",
+          "image": "assets/img/materials/stoleshnicy/004.jpg"
+        },
+        {
+          "name": "S Луксор",
+          "image": "assets/img/materials/stoleshnicy/005.jpg"
+        },
+        {
+          "name": "S Мрамор бежевый",
+          "image": "assets/img/materials/stoleshnicy/006.jpg"
+        },
+        {
+          "name": "S Лукка",
+          "image": "assets/img/materials/stoleshnicy/007.jpg"
+        },
+        {
+          "name": "S Ракушки",
+          "image": "assets/img/materials/stoleshnicy/008.jpg"
+        },
+        {
+          "name": "S Мрамор бежевый светлый",
+          "image": "assets/img/materials/stoleshnicy/009.jpg"
+        },
+        {
+          "name": "S Мозаика итальянская",
+          "image": "assets/img/materials/stoleshnicy/010.jpg"
+        },
+        {
+          "name": "S Лазурит уральский",
+          "image": "assets/img/materials/stoleshnicy/011.jpg"
+        },
+        {
+          "name": "S E-1 Малахит уральский",
+          "image": "assets/img/materials/stoleshnicy/012.jpg"
+        },
+        {
+          "name": "S Антарес",
+          "image": "assets/img/materials/stoleshnicy/013.jpg"
+        },
+        {
+          "name": "S Гранит сардинский",
+          "image": "assets/img/materials/stoleshnicy/014.jpg"
+        },
+        {
+          "name": "S Травертин римский",
+          "image": "assets/img/materials/stoleshnicy/015.jpg"
+        },
+        {
+          "name": "S Гренобль",
+          "image": "assets/img/materials/stoleshnicy/016.jpg"
+        },
+        {
+          "name": "S E-1 Янтарь золотой",
+          "image": "assets/img/materials/stoleshnicy/017.jpg"
+        },
+        {
+          "name": "S E-1 Ниагара",
+          "image": "assets/img/materials/stoleshnicy/018.jpg"
+        },
+        {
+          "name": "S Ардезия",
+          "image": "assets/img/materials/stoleshnicy/019.jpg"
+        },
+        {
+          "name": "S Орех Гварнери",
+          "image": "assets/img/materials/stoleshnicy/020.jpg"
+        },
+        {
+          "name": "C Дуб файнлайн",
+          "image": "assets/img/materials/stoleshnicy/021.jpg"
+        },
+        {
+          "name": "7 Зебрано малавийское",
+          "image": "assets/img/materials/stoleshnicy/022.jpg"
+        },
+        {
+          "name": "7 Мистик страйп",
+          "image": "assets/img/materials/stoleshnicy/023.jpg"
+        },
+        {
+          "name": "7 Мистик страйп",
+          "image": "assets/img/materials/stoleshnicy/024.jpg"
+        },
+        {
+          "name": "Ms Каза страйп",
+          "image": "assets/img/materials/stoleshnicy/025.jpg"
+        },
+        {
+          "name": "S Тростник морской",
+          "image": "assets/img/materials/stoleshnicy/026.jpg"
+        },
+        {
+          "name": "C Вишня классическао",
+          "image": "assets/img/materials/stoleshnicy/027.jpg"
+        },
+        {
+          "name": "M Дуглас светлый",
+          "image": "assets/img/materials/stoleshnicy/028.jpg"
+        },
+        {
+          "name": "М Дуглас темный",
+          "image": "assets/img/materials/stoleshnicy/029.jpg"
+        },
+        {
+          "name": "М Дуглас мокко",
+          "image": "assets/img/materials/stoleshnicy/030.jpg"
+        },
+        {
+          "name": "S Алюминиевая полоса",
+          "image": "assets/img/materials/stoleshnicy/031.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "fasady_massiv",
+      "name": "Фасады массив",
+      "cover": "assets/img/materials/fasady_massiv/001.jpg",
+      "items": [
+        {
+          "name": "Фасад витрина",
+          "image": "assets/img/materials/fasady_massiv/001.jpg"
+        },
+        {
+          "name": "Витрина",
+          "image": "assets/img/materials/fasady_massiv/002.jpg"
+        },
+        {
+          "name": "Имола витрина",
+          "image": "assets/img/materials/fasady_massiv/003.jpg"
+        },
+        {
+          "name": "Имола",
+          "image": "assets/img/materials/fasady_massiv/004.jpg"
+        },
+        {
+          "name": "Каррара витрина",
+          "image": "assets/img/materials/fasady_massiv/005.jpg"
+        },
+        {
+          "name": "Каррара",
+          "image": "assets/img/materials/fasady_massiv/006.jpg"
+        },
+        {
+          "name": "Колизей витрина",
+          "image": "assets/img/materials/fasady_massiv/007.jpg"
+        },
+        {
+          "name": "Колизей",
+          "image": "assets/img/materials/fasady_massiv/008.jpg"
+        },
+        {
+          "name": "Луизиана витрина",
+          "image": "assets/img/materials/fasady_massiv/009.jpg"
+        },
+        {
+          "name": "Луизиана",
+          "image": "assets/img/materials/fasady_massiv/010.jpg"
+        },
+        {
+          "name": "Наполи витрина",
+          "image": "assets/img/materials/fasady_massiv/011.jpg"
+        },
+        {
+          "name": "Наполи",
+          "image": "assets/img/materials/fasady_massiv/012.jpg"
+        },
+        {
+          "name": "Сиена витрина",
+          "image": "assets/img/materials/fasady_massiv/013.jpg"
+        },
+        {
+          "name": "Сиена",
+          "image": "assets/img/materials/fasady_massiv/014.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "cvet_ldsp",
+      "name": "Декоры ЛДСП",
+      "cover": "assets/img/materials/cvet_ldsp/001.jpg",
+      "items": [
+        {
+          "name": "Бук бавария светлый",
+          "image": "assets/img/materials/cvet_ldsp/001.jpg"
+        },
+        {
+          "name": "Бук натура",
+          "image": "assets/img/materials/cvet_ldsp/002.jpg"
+        },
+        {
+          "name": "Венге 138",
+          "image": "assets/img/materials/cvet_ldsp/003.jpg"
+        },
+        {
+          "name": "Венге 140",
+          "image": "assets/img/materials/cvet_ldsp/004.jpg"
+        },
+        {
+          "name": "Венге",
+          "image": "assets/img/materials/cvet_ldsp/005.jpg"
+        },
+        {
+          "name": "Вишня оксфорд",
+          "image": "assets/img/materials/cvet_ldsp/006.jpg"
+        },
+        {
+          "name": "Дуб атланта",
+          "image": "assets/img/materials/cvet_ldsp/007.jpg"
+        },
+        {
+          "name": "Дуб паллада",
+          "image": "assets/img/materials/cvet_ldsp/008.jpg"
+        },
+        {
+          "name": "Дуб седан",
+          "image": "assets/img/materials/cvet_ldsp/009.jpg"
+        },
+        {
+          "name": "Дуб французский",
+          "image": "assets/img/materials/cvet_ldsp/010.jpg"
+        },
+        {
+          "name": "Клен медисон",
+          "image": "assets/img/materials/cvet_ldsp/011.jpg"
+        },
+        {
+          "name": "Ольха горная",
+          "image": "assets/img/materials/cvet_ldsp/012.jpg"
+        },
+        {
+          "name": "Оранж",
+          "image": "assets/img/materials/cvet_ldsp/013.jpg"
+        },
+        {
+          "name": "Орех 4835",
+          "image": "assets/img/materials/cvet_ldsp/014.jpg"
+        },
+        {
+          "name": "Орех донской",
+          "image": "assets/img/materials/cvet_ldsp/015.jpg"
+        },
+        {
+          "name": "Орех итальянский",
+          "image": "assets/img/materials/cvet_ldsp/016.jpg"
+        },
+        {
+          "name": "Персик",
+          "image": "assets/img/materials/cvet_ldsp/017.jpg"
+        },
+        {
+          "name": "Салатовый",
+          "image": "assets/img/materials/cvet_ldsp/018.jpg"
+        },
+        {
+          "name": "Светло синий 1716",
+          "image": "assets/img/materials/cvet_ldsp/019.jpg"
+        },
+        {
+          "name": "Светло синий",
+          "image": "assets/img/materials/cvet_ldsp/020.jpg"
+        },
+        {
+          "name": "Серый",
+          "image": "assets/img/materials/cvet_ldsp/021.jpg"
+        },
+        {
+          "name": "Слива валлис",
+          "image": "assets/img/materials/cvet_ldsp/022.jpg"
+        },
+        {
+          "name": "Эбони светлый",
+          "image": "assets/img/materials/cvet_ldsp/023.jpg"
+        },
+        {
+          "name": "Эбони темный",
+          "image": "assets/img/materials/cvet_ldsp/024.jpg"
+        }
+      ]
+    }
+  ],
+  "panoramas": [
+    {
+      "slug": "kitchen-black-brown",
+      "title": "Кухня",
+      "description": "Интерактивная 3D-панорама проекта «Кухня».",
+      "cover": "assets/img/panoramas/kitchen-black-brown.jpg",
+      "link": "/uslugi/panoramy/kitchen-black-brown/"
+    },
+    {
+      "slug": "detskaya",
+      "title": "Детская комната",
+      "description": "Интерактивная 3D-панорама проекта «Детская комната».",
+      "cover": "assets/img/panoramas/detskaya.jpg",
+      "link": "/uslugi/panoramy/detskaya/"
+    },
+    {
+      "slug": "children-green",
+      "title": "Детская",
+      "description": "Интерактивная 3D-панорама проекта «Детская».",
+      "cover": "assets/img/panoramas/children-green.jpg",
+      "link": "/uslugi/panoramy/children-green/"
+    },
+    {
+      "slug": "black-and-red",
+      "title": "Кухня",
+      "description": "Интерактивная 3D-панорама проекта «Кухня».",
+      "cover": "assets/img/panoramas/black-and-red.jpg",
+      "link": "/uslugi/panoramy/black-and-red/"
+    },
+    {
+      "slug": "kitchen-brown",
+      "title": "Кухня",
+      "description": "Интерактивная 3D-панорама проекта «Кухня».",
+      "cover": "assets/img/panoramas/kitchen-brown.jpg",
+      "link": "/uslugi/panoramy/kitchen-brown/"
+    },
+    {
+      "slug": "bedroom",
+      "title": "Спальня",
+      "description": "Интерактивная 3D-панорама проекта «Спальня».",
+      "cover": "assets/img/panoramas/bedroom.jpg",
+      "link": "/uslugi/panoramy/bedroom/"
+    },
+    {
+      "slug": "kitchen-beige",
+      "title": "Кухня",
+      "description": "Интерактивная 3D-панорама проекта «Кухня».",
+      "cover": "assets/img/panoramas/kitchen-beige.jpg",
+      "link": "/uslugi/panoramy/kitchen-beige/"
+    },
+    {
+      "slug": "kitchen-black-white",
+      "title": "Кухня",
+      "description": "Интерактивная 3D-панорама проекта «Кухня».",
+      "cover": "assets/img/panoramas/kitchen-black-white.jpg",
+      "link": "/uslugi/panoramy/kitchen-black-white/"
+    }
+  ],
+  "updated": "2026-11"
+}
