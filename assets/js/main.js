@@ -18,7 +18,7 @@
   var FAV_KEY = "akv:favorites:v1";
   var SITE_EMAIL = "romalat@ya.ru";
   // Google Apps Script: принимает заявку и отправляет письмо с Gmail на SITE_EMAIL.
-  var FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbxHyTtz8ShwFj5fcJEW803pSw4KN8w3Z-clLL9puaevj6K3rBuzHoTgoaYMUeJ0ABJz/exec";
+  var FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbyEpSmOS7WkrJ7UKrpqitBZ_kpQFY0EjO9t9ZP2zMqgoz4_C4dvACmOO11_e_K5XjAa/exec";
   var FORM_SECRET = "akv_9f3c1d7e2b6a4c8f";
   var COOKIE_KEY = "akv_cookie_consent_v1";
 
