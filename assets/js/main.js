@@ -17,8 +17,9 @@
   };
   var FAV_KEY = "akv:favorites:v1";
   var SITE_EMAIL = "romalat@ya.ru";
-  var FORM_ENDPOINT = "send.php";
-  var FORM_FALLBACK = "https://formsubmit.co/ajax/" + SITE_EMAIL;
+  // Google Apps Script: принимает заявку и отправляет письмо с Gmail на SITE_EMAIL.
+  var FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbxHyTtz8ShwFj5fcJEW803pSw4KN8w3Z-clLL9puaevj6K3rBuzHoTgoaYMUeJ0ABJz/exec";
+  var FORM_SECRET = "akv_9f3c1d7e2b6a4c8f";
   var COOKIE_KEY = "akv_cookie_consent_v1";
 
   /* ---------------- helpers ---------------- */
@@ -420,14 +421,12 @@
       agree: form.elements.agree.checked ? "1" : "",
       page: location.href,
       form: form.getAttribute("data-form-name") || "site",
-      _subject: "Заявка с сайта Акварель — " + name,
-      _template: "table",
-      _captcha: "false",
+      secret: FORM_SECRET,
       _honey: honey
     };
   }
 
-  function postForm(url, payload, timeout) {
+  function postToScript(url, payload, timeout) {
     return new Promise(function (resolve, reject) {
       if (!window.fetch) { reject(new Error("fetch unavailable")); return; }
       var ctrl = window.AbortController ? new AbortController() : null;
@@ -435,23 +434,18 @@
         if (ctrl) ctrl.abort();
         reject(new Error("timeout"));
       }, timeout);
+      var body = new URLSearchParams();
+      Object.keys(payload).forEach(function (k) {
+        body.append(k, payload[k] == null ? "" : payload[k]);
+      });
       fetch(url, {
         method: "POST",
-        headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify(payload),
-        credentials: "omit",
+        mode: "no-cors",
+        body: body.toString(),
         signal: ctrl ? ctrl.signal : undefined
-      }).then(function (res) {
+      }).then(function () {
         clearTimeout(timer);
-        return res.text().then(function (text) {
-          var data = null;
-          try { data = JSON.parse(text); } catch (e) {}
-          if (!res.ok) throw new Error("http " + res.status);
-          if (!data) throw new Error("invalid response");
-          if (data.ok === false) throw new Error(data.error || "rejected");
-          if (data.success === false || data.success === "false") throw new Error("rejected");
-          resolve(data);
-        });
+        resolve({ ok: true });
       }).catch(function (err) {
         clearTimeout(timer);
         reject(err);
@@ -495,17 +489,11 @@
       setTimeout(function () { window.location.href = href; }, 500);
     }
 
-    postForm(FORM_ENDPOINT, payload, 8000)
+    postToScript(FORM_ENDPOINT, payload, 20000)
       .then(function () {
         finish(true, "Спасибо! Заявка отправлена. Перезвоним в рабочее время.", true);
       })
-      .catch(function () {
-        postForm(FORM_FALLBACK, payload, 15000)
-          .then(function () {
-            finish(true, "Спасибо! Заявка отправлена. Перезвоним в рабочее время.", true);
-          })
-          .catch(fallbackMailto);
-      });
+      .catch(fallbackMailto);
   }
   function showStatus(el, text, ok) {
     if (!el) return;
