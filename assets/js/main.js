@@ -16,6 +16,10 @@
     "torgovoe-oborudovanie": { name: "Торговое оборудование", short: "Торговое оборудование", desc: "Прилавки, витрины и стеллажи для магазинов, салонов и кафе." }
   };
   var FAV_KEY = "akv:favorites:v1";
+  var SITE_EMAIL = "romalat@ya.ru";
+  var FORM_ENDPOINT = "send.php";
+  var FORM_FALLBACK = "https://formsubmit.co/ajax/" + SITE_EMAIL;
+  var COOKIE_KEY = "akv_cookie_consent_v1";
 
   /* ---------------- helpers ---------------- */
   function $(sel, root) { return (root || document).querySelector(sel); }
@@ -359,15 +363,17 @@
       '<div class="modal__eyebrow">Акварель · Воронеж</div>' +
       '<h2 data-form-title>Обсудить проект</h2>' +
       '<p data-form-note>Оставьте заявку — перезвоним в рабочее время и ответим на вопросы.</p>' +
-      '<form class="form" novalidate data-form>' +
+      '<form class="form" novalidate data-form data-form-name="modal">' +
       '<div class="form-row"><div class="field"><label for="fName">Имя</label>' +
       '<input id="fName" name="name" type="text" placeholder="Как к вам обращаться" required></div>' +
       '<div class="field"><label for="fPhone">Телефон</label>' +
       '<input id="fPhone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" required></div></div>' +
       '<div class="field"><label for="fMsg">Задача</label>' +
       '<textarea id="fMsg" name="message" placeholder="Что хотите заказать, размеры, сроки"></textarea></div>' +
+      '<input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">' +
       '<label class="checkbox"><input type="checkbox" name="agree" required>' +
-      '<span>Согласен на обработку персональных данных</span></label>' +
+      '<span>Я согласен на обработку персональных данных в соответствии с <a href="privacy.html" target="_blank" rel="noopener">Политикой</a> и <a href="consent.html" target="_blank" rel="noopener">Согласием</a></span></label>' +
+      '<p class="form-legal">Отправляя заявку, вы подтверждаете, что ознакомлены с <a href="offer.html" target="_blank" rel="noopener">условиями публичной оферты</a>.</p>' +
       '<div class="form-status" data-form-status role="status"></div>' +
       '<button class="btn btn--primary btn--block" type="submit">Отправить заявку</button>' +
       '<p style="font-size:11px;color:var(--muted)">Или позвоните: <a href="tel:+74732584325" style="font-weight:700">+7 (473) 258-43-25</a></p>' +
@@ -402,28 +408,109 @@
     if (m) m.classList.remove("is-open");
     document.body.classList.remove("no-scroll");
   }
+  function formPayload(form) {
+    var name = form.elements.name.value.trim();
+    var phone = form.elements.phone.value.trim();
+    var msg = form.elements.message.value.trim();
+    var honey = form.elements._honey ? form.elements._honey.value.trim() : "";
+    return {
+      name: name,
+      phone: phone,
+      message: msg,
+      agree: form.elements.agree.checked ? "1" : "",
+      page: location.href,
+      form: form.getAttribute("data-form-name") || "site",
+      _subject: "Заявка с сайта Акварель — " + name,
+      _template: "table",
+      _captcha: "false",
+      _honey: honey
+    };
+  }
+
+  function postForm(url, payload, timeout) {
+    return new Promise(function (resolve, reject) {
+      if (!window.fetch) { reject(new Error("fetch unavailable")); return; }
+      var ctrl = window.AbortController ? new AbortController() : null;
+      var timer = setTimeout(function () {
+        if (ctrl) ctrl.abort();
+        reject(new Error("timeout"));
+      }, timeout);
+      fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify(payload),
+        credentials: "omit",
+        signal: ctrl ? ctrl.signal : undefined
+      }).then(function (res) {
+        clearTimeout(timer);
+        return res.text().then(function (text) {
+          var data = null;
+          try { data = JSON.parse(text); } catch (e) {}
+          if (!res.ok) throw new Error("http " + res.status);
+          if (!data) throw new Error("invalid response");
+          if (data.ok === false) throw new Error(data.error || "rejected");
+          if (data.success === false || data.success === "false") throw new Error("rejected");
+          resolve(data);
+        });
+      }).catch(function (err) {
+        clearTimeout(timer);
+        reject(err);
+      });
+    });
+  }
+
   function submitForm(form, status) {
+    if (form.getAttribute("data-sending") === "1") return;
     var name = form.elements.name.value.trim();
     var phone = form.elements.phone.value.trim();
     var agree = form.elements.agree.checked;
-    var msg = form.elements.message.value.trim();
     if (name.length < 2) { showStatus(status, "Укажите, как к вам обращаться", false); form.elements.name.focus(); return; }
     if (phone.replace(/\D/g, "").length < 10) { showStatus(status, "Проверьте номер телефона", false); form.elements.phone.focus(); return; }
     if (!agree) { showStatus(status, "Нужно согласие на обработку данных", false); return; }
 
-    var body = "Заявка с сайта Акварель\n\nИмя: " + name + "\nТелефон: " + phone +
-      (msg ? "\nЗадача: " + msg : "");
-    var href = "mailto:romalat@ya.ru?subject=" + encodeURIComponent("Заявка с сайта — " + name) +
-      "&body=" + encodeURIComponent(body);
-    showStatus(status, "Спасибо! Открываем почтовую программу для отправки…", true);
-    setTimeout(function () { window.location.href = href; }, 350);
-    form.reset();
-    setTimeout(closeForm, 2600);
+    var payload = formPayload(form);
+    var btn = form.querySelector('button[type="submit"]');
+    var btnText = btn ? btn.textContent : "";
+    form.setAttribute("data-sending", "1");
+    if (btn) { btn.disabled = true; btn.textContent = "Отправляем…"; }
+    showStatus(status, "Отправляем заявку…", "pending");
+
+    function finish(ok, text, reset) {
+      form.removeAttribute("data-sending");
+      if (btn) { btn.disabled = false; btn.textContent = btnText; }
+      showStatus(status, text, ok);
+      if (reset) {
+        form.reset();
+        setTimeout(closeForm, 2600);
+      }
+    }
+
+    function fallbackMailto() {
+      var body = "Заявка с сайта Акварель\n\nИмя: " + name + "\nТелефон: " + phone +
+        (payload.message ? "\nЗадача: " + payload.message : "") +
+        "\nСтраница: " + location.href;
+      var href = "mailto:" + SITE_EMAIL + "?subject=" + encodeURIComponent("Заявка с сайта — " + name) +
+        "&body=" + encodeURIComponent(body);
+      finish(false, "Не удалось отправить автоматически. Открываем почтовую программу — если она не открылась, напишите на " + SITE_EMAIL + ".", false);
+      setTimeout(function () { window.location.href = href; }, 500);
+    }
+
+    postForm(FORM_ENDPOINT, payload, 8000)
+      .then(function () {
+        finish(true, "Спасибо! Заявка отправлена. Перезвоним в рабочее время.", true);
+      })
+      .catch(function () {
+        postForm(FORM_FALLBACK, payload, 15000)
+          .then(function () {
+            finish(true, "Спасибо! Заявка отправлена. Перезвоним в рабочее время.", true);
+          })
+          .catch(fallbackMailto);
+      });
   }
   function showStatus(el, text, ok) {
     if (!el) return;
     el.textContent = text;
-    el.className = "form-status " + (ok ? "is-success" : "is-error");
+    el.className = "form-status " + (ok === "pending" ? "is-pending" : ok ? "is-success" : "is-error");
   }
 
   /* ---------------- reveal ---------------- */
@@ -1416,9 +1503,27 @@
     $$("[data-inline-form]").forEach(function (form) {
       form.addEventListener("submit", function (e) {
         e.preventDefault();
-        submitForm(form, $("[data-form-status]", form.parentNode) || $(".form-status", form));
+        submitForm(form, $("[data-form-status]", form) || $(".form-status", form));
       });
     });
+  }
+
+  /* ---------------- cookie notice ---------------- */
+  function initCookieNotice() {
+    var el = $("[data-cookie-notice]");
+    if (!el) return;
+    var stored = null;
+    try { stored = localStorage.getItem(COOKIE_KEY); } catch (e) {}
+    if (stored) { el.hidden = true; return; }
+    setTimeout(function () { el.hidden = false; }, 900);
+    function choose(value) {
+      try { localStorage.setItem(COOKIE_KEY, value); } catch (e) {}
+      el.hidden = true;
+    }
+    var accept = $("[data-cookie-accept]", el);
+    var necessary = $("[data-cookie-necessary]", el);
+    if (accept) accept.addEventListener("click", function () { choose("all"); });
+    if (necessary) necessary.addEventListener("click", function () { choose("necessary"); });
   }
 
   /* ---------------- global wiring ---------------- */
@@ -1455,6 +1560,7 @@
     initPdfLinks();
     initConfigurator();
     initInlineForm();
+    initCookieNotice();
     initReveal();
     paintFavStates();
 
