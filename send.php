@@ -3,8 +3,8 @@
  * Обработчик заявок сайта «Акварель».
  *
  * Принимает POST (JSON или form-data), проверяет данные и отправляет письмо
- * на romalat@ya.ru. Если PHP-mail недоступен, JavaScript переключается на
- * резервный сервис FormSubmit.co и затем на mailto:.
+ * на romalat@ya.ru. Запасной вариант на статическом хостинге — Google Apps
+ * Script (tools/apps_script.gs) и затем mailto:.
  *
  * Требования: PHP 7.4+, включённая функция mail().
  */
